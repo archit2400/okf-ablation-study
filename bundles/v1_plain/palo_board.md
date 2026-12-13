@@ -1,0 +1,3 @@
+# palo_board
+
+Dashboard that displays the nolo_score metric and refreshes every 6 minutes. Owned by the Beacon team.

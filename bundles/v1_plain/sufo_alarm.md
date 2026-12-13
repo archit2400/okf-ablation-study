@@ -1,0 +1,3 @@
+# sufo_alarm
+
+Alert that watches the nolo_score metric. It escalates to the on-call engineer after 41 minutes without acknowledgement. Owned by the Lantern team.

@@ -1,0 +1,23 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Exclude local scratch & pilot files
+pilot_reuslts/
+pilot_runs/
+okf_work_revised_v4*
+results_nav2_*
+scored_results_nav2_*
+results_openai_gpt-*
+results.csv
+dataset_review.txt
+list_groq_models.py
+test_llm.py
+git init
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/archit2400/okf-ablation-study.git
+git push -u origin main

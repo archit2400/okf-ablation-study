@@ -1,0 +1,46 @@
+variant,type,question,gold,steps,opened,answer
+v1_plain,parallel,"What is the cheapest single UC Cash pack that contains enough UC to buy the Elite Outfit Crate, and what is its price?","The 325-UC pack, costing ₹399",0,,not found
+v1_plain,parallel,How many hours shorter is the manual-review deadline than a friend request's expiry period?,24 hours,2,friend_requests; report_queue,24 hours
+v1_plain,parallel,How many more friend requests may a player send per UTC day than the number of players supported in a team text channel?,15 requests,0,,not found
+v1_plain,chain,Who owns the table used as the source for the active_player metric?,Platform,2,active_player; player_sessions,Platform
+v1_plain,chain,How many points does a win award in the ranked tier whose minimum threshold is 200 points?,15 points,0,,not found
+v1_plain,chain,Which columns are stored in the table that replaced the legacy login-record table?,"player_id, session_start, session_end",0,,"login_id, player_id, login_timestamp, ip_address, device_type, region, success"
+v1_plain,chain,What is the maximum match size for the mode selected by player P-1042?,10 players,0,,5
+v1_plain,chain,What unique identifier connects a player account to its authenticated session records?,player_id,0,,not found
+v1_plain,chain,What unique identifier does a report use to identify its target player account?,player_id,1,report_queue,player_id
+v2_frontmatter,parallel,"What is the cheapest single UC Cash pack that contains enough UC to buy the Elite Outfit Crate, and what is its price?","The 325-UC pack, costing ₹399",0,,not found
+v2_frontmatter,parallel,How many hours shorter is the manual-review deadline than a friend request's expiry period?,24 hours,1,friend_requests,24 hours
+v2_frontmatter,parallel,How many more friend requests may a player send per UTC day than the number of players supported in a team text channel?,15 requests,0,,not found
+v2_frontmatter,chain,Who owns the table used as the source for the active_player metric?,Platform,2,active_player; player_sessions,Platform
+v2_frontmatter,chain,How many points does a win award in the ranked tier whose minimum threshold is 200 points?,15 points,0,,not found
+v2_frontmatter,chain,Which columns are stored in the table that replaced the legacy login-record table?,"player_id, session_start, session_end",0,,not found
+v2_frontmatter,chain,What is the maximum match size for the mode selected by player P-1042?,10 players,0,,not found
+v2_frontmatter,chain,What unique identifier connects a player account to its authenticated session records?,player_id,0,,not found
+v2_frontmatter,chain,What unique identifier does a report use to identify its target player account?,player_id,1,report_queue,player_id
+v3_links,parallel,"What is the cheapest single UC Cash pack that contains enough UC to buy the Elite Outfit Crate, and what is its price?","The 325-UC pack, costing ₹399",0,,not found
+v3_links,parallel,How many hours shorter is the manual-review deadline than a friend request's expiry period?,24 hours,1,friend_requests,24 hours
+v3_links,parallel,How many more friend requests may a player send per UTC day than the number of players supported in a team text channel?,15 requests,0,,not found
+v3_links,chain,Who owns the table used as the source for the active_player metric?,Platform,2,active_player; player_sessions,Platform
+v3_links,chain,How many points does a win award in the ranked tier whose minimum threshold is 200 points?,15 points,0,,not found
+v3_links,chain,Which columns are stored in the table that replaced the legacy login-record table?,"player_id, session_start, session_end",0,,not found
+v3_links,chain,What is the maximum match size for the mode selected by player P-1042?,10 players,1,players,4
+v3_links,chain,What unique identifier connects a player account to its authenticated session records?,player_id,0,,not found
+v3_links,chain,What unique identifier does a report use to identify its target player account?,player_id,1,report_queue,player_id
+v4_index,parallel,"What is the cheapest single UC Cash pack that contains enough UC to buy the Elite Outfit Crate, and what is its price?","The 325-UC pack, costing ₹399",0,,not found
+v4_index,parallel,How many hours shorter is the manual-review deadline than a friend request's expiry period?,24 hours,0,,120 hours
+v4_index,parallel,How many more friend requests may a player send per UTC day than the number of players supported in a team text channel?,15 requests,0,,not found
+v4_index,chain,Who owns the table used as the source for the active_player metric?,Platform,2,active_player; player_sessions,Platform
+v4_index,chain,How many points does a win award in the ranked tier whose minimum threshold is 200 points?,15 points,1,reward_tiers,15 points
+v4_index,chain,Which columns are stored in the table that replaced the legacy login-record table?,"player_id, session_start, session_end",0,,"player_id, session_start, session_end"
+v4_index,chain,What is the maximum match size for the mode selected by player P-1042?,10 players,0,,not found
+v4_index,chain,What unique identifier connects a player account to its authenticated session records?,player_id,0,,player_id
+v4_index,chain,What unique identifier does a report use to identify its target player account?,player_id,1,report_queue,player_id
+v5_full,parallel,"What is the cheapest single UC Cash pack that contains enough UC to buy the Elite Outfit Crate, and what is its price?","The 325-UC pack, costing ₹399",0,,not found
+v5_full,parallel,How many hours shorter is the manual-review deadline than a friend request's expiry period?,24 hours,0,,48 hours
+v5_full,parallel,How many more friend requests may a player send per UTC day than the number of players supported in a team text channel?,15 requests,1,friend_requests,19
+v5_full,chain,Who owns the table used as the source for the active_player metric?,Platform,2,active_player; player_sessions,Platform
+v5_full,chain,How many points does a win award in the ranked tier whose minimum threshold is 200 points?,15 points,0,,15 points
+v5_full,chain,Which columns are stored in the table that replaced the legacy login-record table?,"player_id, session_start, session_end",0,,"player_id, session_start, session_end"
+v5_full,chain,What is the maximum match size for the mode selected by player P-1042?,10 players,0,,not found
+v5_full,chain,What unique identifier connects a player account to its authenticated session records?,player_id,0,,player_id
+v5_full,chain,What unique identifier does a report use to identify its target player account?,player_id,1,report_queue,player_id

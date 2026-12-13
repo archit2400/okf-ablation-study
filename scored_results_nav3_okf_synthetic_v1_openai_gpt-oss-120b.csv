@@ -1,0 +1,576 @@
+variant,type,question,gold,steps,opened,answer,llm_calls,prompt_tokens,completion_tokens,correct,never_opened,step_limit,protocol_fail,files_seen_count,needed_found,grounded_correct,ungrounded_correct,est_llm_calls,total_tokens
+v1_plain,single,How many days of history does the haka_grid table keep?,46,0,,not found (never opened a file),6,3127,1413,False,True,False,True,0,False,False,False,6,4540
+v1_plain,chain,"What rolling window, in days, does the metric shown on the mira_board dashboard use?",53,2,mira_board; tiha_rate,53,3,1649,324,True,False,False,False,2,True,True,False,3,1973
+v1_plain,chain,Which team owns the table behind the metric shown on the gipa_board dashboard?,Lantern,1,gipa_board,Harbor team,3,1590,553,False,False,False,False,1,False,False,False,3,2143
+v1_plain,chain,"What rolling window, in days, does the metric watched by alert tira_alarm use?",51,1,tira_alarm,not found (step limit),6,3442,468,False,False,True,True,1,False,False,False,6,3910
+v1_plain,chain,Which team owns the table that replaced the legacy table legacy_zuve_snapshots?,Mosaic,1,zube_registry,Tundra team,5,2658,1022,False,False,False,False,1,False,False,False,5,3680
+v1_plain,chain,What is the primary key column of the table that replaced the legacy table legacy_kara_events?,loka_id,1,kano_events,lopa_id,3,1602,777,False,False,False,False,1,False,False,False,3,2379
+v1_plain,chain,"What rolling window, in days, does the metric watched by alert razu_alarm use?",12,2,razu_alarm; kalo_score,12,3,1668,292,True,False,False,False,2,True,True,False,3,1960
+v1_plain,chain,What is the primary key column of the table behind the metric watched by alert tira_alarm?,loka_id,1,tira_alarm,not found,2,1072,171,False,False,False,False,1,False,False,False,2,1243
+v1_plain,chain,What is the primary key column of the table behind the metric watched by alert tibe_alarm?,give_id,3,tibe_alarm; suti_score; zusu_events,give_id,5,2839,499,True,False,False,False,3,True,True,False,5,3338
+v1_plain,chain,"What rolling window, in days, does the metric shown on the palo_board dashboard use?",16,0,,not found (never opened a file),6,3163,1739,False,True,False,True,0,False,False,False,6,4902
+v1_plain,parallel,How many more days of history does the zube_registry table keep than the fono_manifest table?,6,2,fono_manifest; zube_registry,6 days,4,2213,394,True,False,False,False,2,True,True,False,4,2607
+v1_plain,single,What is the primary key column of the kasu_ticks table?,hagi_id,1,kasu_ticks,hagi_id,2,1062,206,True,False,False,False,1,True,True,False,2,1268
+v1_plain,single,"How often, in minutes, does the noti_board dashboard refresh?",59,0,,not found (never opened a file),6,3139,972,False,True,False,True,0,False,False,False,6,4111
+v1_plain,parallel,"What is the combined rolling window, in days, of the belo_spread and tisu_latency metrics?",71,2,tisu_latency; belo_spread,71 days,3,1664,272,True,False,False,False,2,True,True,False,3,1936
+v1_plain,chain,Which team owns the table that the tiha_rate metric is computed from?,Tundra,0,,not found (never opened a file),6,3145,1203,False,True,False,True,0,False,False,False,6,4348
+v1_plain,chain,"What rolling window, in days, does the metric shown on the nora_board dashboard use?",34,2,nora_board; sura_spread,34,4,2189,339,True,False,False,False,2,True,True,False,4,2528
+v1_plain,single,On what date was the legacy table legacy_rano_grid retired?,2025-05-02,1,legacy_rano_grid,2025-05-02,2,1065,125,True,False,False,False,1,True,True,False,2,1190
+v1_plain,chain,"What rolling window, in days, does the metric shown on the halo_board dashboard use?",12,1,halo_board,7,3,1594,583,False,False,False,False,1,False,False,False,3,2177
+v1_plain,parallel,How many more days of history does the zube_registry table keep than the tizu_events table?,192,2,zube_registry; tizu_events,192 days,4,2210,615,True,False,False,False,2,True,True,False,4,2825
+v1_plain,single,After how many minutes without acknowledgement does alert tilo_alarm escalate?,35,0,,not found (never opened a file),6,3133,1012,False,True,False,True,0,False,False,False,6,4145
+v1_plain,chain,How many days of history does the table behind the gifo_volume metric keep?,86,1,gifo_volume,42 days,3,1590,277,False,False,False,False,1,False,False,False,3,1867
+v1_plain,chain,What is the primary key column of the table behind the metric watched by alert milo_alarm?,sulo_id,3,milo_alarm; tiha_rate; noka_log,sulo_id,5,2840,501,True,False,False,False,3,True,True,False,5,3341
+v1_plain,parallel,"What is the combined rolling window, in days, of the sura_spread and beti_spread metrics?",89,2,sura_spread; beti_spread,89 days,3,1671,570,True,False,False,False,2,True,True,False,3,2241
+v1_plain,chain,How many days of history does the table behind the kalo_score metric keep?,334,1,kalo_score,12 days,3,1590,340,False,False,False,False,1,False,False,False,3,1930
+v1_plain,chain,What is the primary key column of the table that replaced the legacy table legacy_rano_grid?,hagi_id,2,legacy_rano_grid; kasu_ticks,hagi_id,3,1679,338,True,False,False,False,2,True,True,False,3,2017
+v1_plain,parallel,How many minutes longer does alert sufo_alarm wait before escalating than alert razu_alarm?,37,2,sufo_alarm; razu_alarm,37 minutes,4,2206,609,True,False,False,False,2,True,True,False,4,2815
+v1_plain,single,How many days of history does the kasu_ticks table keep?,86,1,kasu_ticks,86 days,2,1062,167,True,False,False,False,1,True,True,False,2,1229
+v1_plain,parallel,How many minutes longer does alert loha_alarm wait before escalating than alert razu_alarm?,11,2,loha_alarm; razu_alarm,11 minutes,4,2208,559,True,False,False,False,2,True,True,False,4,2767
+v1_plain,chain,"What rolling window, in days, does the metric watched by alert loha_alarm use?",55,2,loha_alarm; beti_spread,55 days,3,1672,270,True,False,False,False,2,True,True,False,3,1942
+v1_plain,chain,How many days of history does the table behind the fobe_spread metric keep?,23,1,fobe_spread,54 days,3,1595,421,False,False,False,False,1,False,False,False,3,2016
+v1_plain,single,"What rolling window, in days, does the fozu_ratio metric use?",25,1,fozu_ratio,25 days,2,1063,185,True,False,False,False,1,True,True,False,2,1248
+v1_plain,chain,Which team owns the table behind the metric shown on the mira_board dashboard?,Tundra,2,mira_board; tiha_rate,not found,3,1640,321,False,False,False,False,2,False,False,False,3,1961
+v1_plain,single,What is the primary key column of the noka_log table?,sulo_id,1,noka_log,sulo_id,2,1064,137,True,False,False,False,1,True,True,False,2,1201
+v1_plain,chain,How many days of history does the table behind the rami_score metric keep?,202,1,rami_score,51 days,3,1590,355,False,False,False,False,1,False,False,False,3,1945
+v1_plain,chain,Which team owns the table that the sura_spread metric is computed from?,Harbor,0,,not found (never opened a file),6,3151,1660,False,True,False,True,0,False,False,False,6,4811
+v1_plain,chain,"What rolling window, in days, does the metric watched by alert tibe_alarm use?",41,2,tibe_alarm; suti_score,41 days,4,2200,335,True,False,False,False,2,True,True,False,4,2535
+v1_plain,chain,"What rolling window, in days, does the metric watched by alert sufo_alarm use?",16,2,sufo_alarm; nolo_score,16,4,2199,449,True,False,False,False,2,True,True,False,4,2648
+v1_plain,chain,Which team owns the table that the fozu_ratio metric is computed from?,Mosaic,1,fozu_ratio,Lantern team,2,1063,225,False,False,False,False,1,False,False,False,2,1288
+v1_plain,chain,"What rolling window, in days, does the metric shown on the noti_board dashboard use?",23,0,,not found (never opened a file),6,3169,1607,False,True,False,True,0,False,False,False,6,4776
+v1_plain,chain,"What rolling window, in days, does the metric watched by alert tilo_alarm use?",54,2,tilo_alarm; fobe_spread,54,4,2202,609,True,False,False,False,2,True,True,False,4,2811
+v1_plain,chain,What is the primary key column of the table behind the metric watched by alert loha_alarm?,suve_id,1,loha_alarm,not found,3,1608,314,False,False,False,False,1,False,False,False,3,1922
+v1_plain,chain,"What rolling window, in days, does the metric watched by alert milo_alarm use?",53,2,milo_alarm; tiha_rate,53 days,3,1669,264,True,False,False,False,2,True,True,False,3,1933
+v1_plain,chain,What is the primary key column of the table behind the metric watched by alert pami_alarm?,lopa_id,3,pami_alarm; tisu_latency; kano_events,lopa_id,5,2835,457,True,False,False,False,3,True,True,False,5,3292
+v1_plain,parallel,How many minutes longer does alert loha_alarm wait before escalating than alert nogi_alarm?,4,1,loha_alarm,not found (step limit),6,3195,809,False,False,True,True,1,False,False,False,6,4004
+v1_plain,chain,What is the primary key column of the table that replaced the legacy table legacy_hami_log?,suve_id,1,kami_log,rave_id,3,1601,520,False,False,False,False,1,False,False,False,3,2121
+v1_plain,parallel,"What is the combined rolling window, in days, of the tiha_rate and ragi_score metrics?",67,0,,not found (never opened a file),6,3181,815,False,True,False,True,0,False,False,False,6,3996
+v1_plain,single,What is the primary key column of the nobe_sessions table?,mino_id,1,nobe_sessions,mino_id,2,1062,141,True,False,False,False,1,True,True,False,2,1203
+v1_plain,single,What is the primary key column of the zube_registry table?,loka_id,1,zube_registry,not found,3,1588,260,False,False,False,False,1,True,False,False,3,1848
+v1_plain,chain,Which team owns the table behind the metric shown on the halo_board dashboard?,Tundra,1,halo_board,Beacon team,2,1058,181,False,False,False,False,1,False,False,False,2,1239
+v1_plain,chain,Which team owns the table behind the metric shown on the zulo_board dashboard?,Lantern,0,,not found (never opened a file),6,3151,1555,False,True,False,True,0,False,False,False,6,4706
+v1_plain,chain,"What rolling window, in days, does the metric watched by alert pami_alarm use?",36,2,pami_alarm; tisu_latency,36,3,1669,243,True,False,False,False,2,True,True,False,3,1912
+v1_plain,single,"How often, in minutes, does the mira_board dashboard refresh?",56,0,,not found (never opened a file),6,3645,924,False,True,False,True,0,False,False,False,6,4569
+v1_plain,chain,"What rolling window, in days, does the metric shown on the vera_board dashboard use?",25,0,,not found (never opened a file),6,3163,1299,False,True,False,True,0,False,False,False,6,4462
+v1_plain,single,After how many minutes without acknowledgement does alert beve_alarm escalate?,19,1,beve_alarm,19 minutes,2,1060,118,True,False,False,False,1,True,True,False,2,1178
+v1_plain,single,"What rolling window, in days, does the rami_score metric use?",51,1,rami_score,51,2,1060,149,True,False,False,False,1,True,True,False,2,1209
+v1_plain,chain,How many days of history does the table behind the tisu_latency metric keep?,61,1,tisu_latency,36 days,3,1591,355,False,False,False,False,1,False,False,False,3,1946
+v1_plain,single,What is the primary key column of the gisu_snapshots table?,befo_id,1,gisu_snapshots,befo_id,2,1066,189,True,False,False,False,1,True,True,False,2,1255
+v1_plain,single,After how many minutes without acknowledgement does alert tira_alarm escalate?,30,1,tira_alarm,30 minutes,3,1584,198,True,False,False,False,1,True,True,False,3,1782
+v1_plain,chain,Which team owns the table that replaced the legacy table legacy_rano_grid?,Quarry,1,legacy_rano_grid,Anchor team,2,1069,231,False,False,False,False,1,False,False,False,2,1300
+v1_plain,single,"What rolling window, in days, does the veha_score metric use?",24,1,veha_score,24,3,1588,220,True,False,False,False,1,True,True,False,3,1808
+v1_plain,chain,Which team owns the table that the kalo_score metric is computed from?,Tundra,1,kalo_score,Lantern team,2,1060,189,False,False,False,False,1,False,False,False,2,1249
+v1_plain,chain,Which team owns the table that the nolo_score metric is computed from?,Tundra,0,,not found (never opened a file),6,3145,1168,False,True,False,True,0,False,False,False,6,4313
+v1_plain,single,How many days of history does the tizu_events table keep?,10,1,tizu_events,10 days,2,1062,171,True,False,False,False,1,True,True,False,2,1233
+v1_plain,chain,"What rolling window, in days, does the metric shown on the zulo_board dashboard use?",54,2,zulo_board; fobe_spread,54,3,1659,325,True,False,False,False,2,True,True,False,3,1984
+v1_plain,parallel,How many more days of history does the bemi_log table keep than the haka_grid table?,16,0,,not found (never opened a file),6,3169,1290,False,True,False,True,0,False,False,False,6,4459
+v1_plain,parallel,How many more days of history does the supa_stream table keep than the haka_grid table?,271,2,supa_stream; haka_grid,271 days,3,1669,315,True,False,False,False,2,True,True,False,3,1984
+v1_plain,parallel,"What is the combined rolling window, in days, of the besu_spread and beti_spread metrics?",78,1,besu_spread,not found (step limit),6,3730,1717,False,False,True,True,1,False,False,False,6,5447
+v1_plain,single,On what date was the legacy table legacy_zuve_snapshots retired?,2025-12-09,1,legacy_zuve_snapshots,2025-12-09,2,1073,163,True,False,False,False,1,True,True,False,2,1236
+v1_plain,single,How many days of history does the migi_manifest table keep?,334,1,migi_manifest,334 days,2,1063,188,True,False,False,False,1,True,True,False,2,1251
+v1_plain,chain,Which team owns the table that replaced the legacy table legacy_vepa_events?,Quarry,0,,not found (never opened a file),6,3151,755,False,True,False,True,0,False,False,False,6,3906
+v1_plain,single,On what date was the legacy table legacy_noha_ticks retired?,2026-02-18,1,legacy_noha_ticks,2026-02-18,2,1065,126,True,False,False,False,1,True,True,False,2,1191
+v1_plain,chain,Which team owns the table that replaced the legacy table legacy_hami_log?,Mosaic,1,legacy_hami_log,Harbor team,2,1069,214,False,False,False,False,1,False,False,False,2,1283
+v1_plain,single,After how many minutes without acknowledgement does alert loha_alarm escalate?,15,1,loha_alarm,15 minutes,2,1065,145,True,False,False,False,1,True,True,False,2,1210
+v1_plain,chain,Which team owns the table that the suti_score metric is computed from?,Harbor,1,suti_score,Tundra team,3,1589,539,False,False,False,False,1,False,False,False,3,2128
+v1_plain,single,How many days of history does the mive_log table keep?,300,1,mive_log,300 days,2,1061,190,True,False,False,False,1,True,True,False,2,1251
+v1_plain,parallel,How many more days of history does the noka_log table keep than the haka_grid table?,41,1,noka_log,not found,2,1076,701,False,False,False,False,1,False,False,False,2,1777
+v1_plain,chain,Which team owns the table that replaced the legacy table legacy_noha_ticks?,Lantern,0,,not found (never opened a file),6,3145,906,False,True,False,True,0,False,False,False,6,4051
+v1_plain,chain,"What rolling window, in days, does the metric shown on the zugi_board dashboard use?",17,2,zugi_board; raha_spread,17,3,1655,321,True,False,False,False,2,True,True,False,3,1976
+v1_plain,single,On what date was the legacy table legacy_hami_log retired?,2025-09-02,1,legacy_hami_log,2025-09-02,2,1065,153,True,False,False,False,1,True,True,False,2,1218
+v1_plain,chain,What is the primary key column of the table that replaced the legacy table legacy_zuve_snapshots?,hano_id,0,,not found (never opened a file),6,3181,1331,False,True,False,True,0,False,False,False,6,4512
+v1_plain,parallel,"What is the combined rolling window, in days, of the kalo_score and fozu_ratio metrics?",37,0,,not found (never opened a file),6,3699,2077,False,True,False,True,0,False,False,False,6,5776
+v1_plain,single,What is the primary key column of the zusu_events table?,give_id,1,zusu_events,give_id,2,1061,176,True,False,False,False,1,True,True,False,2,1237
+v1_plain,single,How many days of history does the zube_registry table keep?,202,1,zube_registry,202 days,2,1063,185,True,False,False,False,1,True,True,False,2,1248
+v1_plain,single,"What rolling window, in days, does the besu_spread metric use?",23,1,besu_spread,23,3,1592,503,True,False,False,False,1,True,True,False,3,2095
+v1_plain,chain,What is the primary key column of the table that replaced the legacy table legacy_vepa_events?,gino_id,2,legacy_vepa_events; bemi_log,gino_id,3,1686,347,True,False,False,False,2,True,True,False,3,2033
+v1_plain,single,On what date was the legacy table legacy_vepa_events retired?,2026-09-01,1,legacy_vepa_events,2026-09-01,2,1069,194,True,False,False,False,1,True,True,False,2,1263
+v1_plain,chain,Which team owns the table behind the metric shown on the noti_board dashboard?,Quarry,1,noti_board,Harbor team,2,1063,170,False,False,False,False,1,False,False,False,2,1233
+v1_plain,single,What is the primary key column of the bemi_log table?,gino_id,1,bemi_log,gino_id,2,1062,124,True,False,False,False,1,True,True,False,2,1186
+v1_plain,single,How many days of history does the fono_manifest table keep?,196,1,fono_manifest,196 days,2,1064,129,True,False,False,False,1,True,True,False,2,1193
+v1_plain,single,"What rolling window, in days, does the tiha_rate metric use?",53,1,tiha_rate,53,2,1061,184,True,False,False,False,1,True,True,False,2,1245
+v1_plain,single,How many days of history does the nobe_sessions table keep?,116,1,nobe_sessions,116 days,2,1062,142,True,False,False,False,1,True,True,False,2,1204
+v1_plain,parallel,"What is the combined rolling window, in days, of the ragi_score and tiha_rate metrics?",67,0,,not found (never opened a file),6,3181,1248,False,True,False,True,0,False,False,False,6,4429
+v1_plain,parallel,How many minutes longer does alert tibe_alarm wait before escalating than alert razu_alarm?,14,2,razu_alarm; tibe_alarm,14 minutes,4,2206,803,True,False,False,False,2,True,True,False,4,3009
+v1_plain,single,"What rolling window, in days, does the tisu_latency metric use?",36,1,tisu_latency,36,3,1588,338,True,False,False,False,1,True,True,False,3,1926
+v1_plain,chain,Which team owns the table behind the metric shown on the palo_board dashboard?,Tundra,1,palo_board,Beacon team,2,1058,186,False,False,False,False,1,False,False,False,2,1244
+v1_plain,chain,What is the primary key column of the table behind the metric watched by alert sufo_alarm?,zura_id,3,sufo_alarm; nolo_score; fono_manifest,zura_id,4,2309,376,True,False,False,False,3,True,True,False,4,2685
+v1_plain,chain,What is the primary key column of the table behind the metric watched by alert tilo_alarm?,nopa_id,1,tilo_alarm,not found,2,1077,182,False,False,False,False,1,False,False,False,2,1259
+v1_plain,single,After how many minutes without acknowledgement does alert tibe_alarm escalate?,18,1,tibe_alarm,18 minutes,2,1064,178,True,False,False,False,1,True,True,False,2,1242
+v1_plain,parallel,How many more days of history does the fono_manifest table keep than the mipa_registry table?,173,2,fono_manifest; mipa_registry,173 days,4,2212,409,True,False,False,False,2,True,True,False,4,2621
+v1_plain,single,"How often, in minutes, does the mibe_board dashboard refresh?",26,1,mibe_board,26,2,1058,196,True,False,False,False,1,True,True,False,2,1254
+v1_plain,single,"How often, in minutes, does the gipa_board dashboard refresh?",47,1,gipa_board,47,3,1584,355,True,False,False,False,1,True,True,False,3,1939
+v1_plain,chain,What is the primary key column of the table behind the metric watched by alert nogi_alarm?,gino_id,1,nogi_alarm,spread_id,3,1608,1019,False,False,False,False,1,False,False,False,3,2627
+v1_plain,parallel,How many more days of history does the nobe_sessions table keep than the noka_log table?,29,2,nobe_sessions; noka_log,29 days,3,1678,312,True,False,False,False,2,True,True,False,3,1990
+v1_plain,chain,How many days of history does the table behind the belo_spread metric keep?,116,1,belo_spread,35 days,3,1591,315,False,False,False,False,1,False,False,False,3,1906
+v1_plain,parallel,How many minutes longer does alert tira_alarm wait before escalating than alert tibe_alarm?,12,2,tira_alarm; tibe_alarm,12,4,2198,664,True,False,False,False,2,True,True,False,4,2862
+v1_plain,chain,How many days of history does the table behind the fozu_ratio metric keep?,46,0,,not found (never opened a file),6,3157,1175,False,True,False,True,0,False,False,False,6,4332
+v1_plain,chain,How many days of history does the table behind the beti_spread metric keep?,317,1,beti_spread,55 days,3,1595,451,False,False,False,False,1,False,False,False,3,2046
+v1_plain,chain,Which team owns the table that replaced the legacy table legacy_kara_events?,Tundra,1,legacy_kara_events,Mosaic team,4,2123,766,False,False,False,False,1,False,False,False,4,2889
+v1_plain,chain,Which team owns the table that the fobe_spread metric is computed from?,Lantern,1,fobe_spread,Anchor team,2,1064,225,False,False,False,False,1,False,False,False,2,1289
+v1_plain,chain,Which team owns the table behind the metric shown on the nora_board dashboard?,Harbor,1,nora_board,Quarry team,2,1063,164,False,False,False,False,1,False,False,False,2,1227
+v1_plain,chain,What is the primary key column of the table that replaced the legacy table legacy_noha_ticks?,mino_id,0,,not found (never opened a file),6,3169,655,False,True,False,True,0,False,False,False,6,3824
+v1_plain,chain,Which team owns the table behind the metric shown on the mibe_board dashboard?,Mosaic,1,mibe_board,Lantern team,2,1062,172,False,False,False,False,1,False,False,False,2,1234
+v1_plain,single,What is the primary key column of the kano_events table?,lopa_id,0,,not found (never opened a file),6,3127,440,False,True,False,True,0,False,False,False,6,3567
+v1_plain,chain,Which team owns the table that the beti_spread metric is computed from?,Mosaic,1,beti_spread,Harbor team,3,1592,284,False,False,False,False,1,False,False,False,3,1876
+v1_plain,single,"How often, in minutes, does the palo_board dashboard refresh?",6,1,palo_board,6 minutes,2,1054,161,True,False,False,False,1,True,True,False,2,1215
+v2_frontmatter,single,How many days of history does the haka_grid table keep?,46,1,haka_grid,46 days,2,1066,254,True,False,False,False,1,True,True,False,2,1320
+v2_frontmatter,chain,"What rolling window, in days, does the metric shown on the mira_board dashboard use?",53,2,mira_board; tiha_rate,53,3,1680,305,True,False,False,False,2,True,True,False,3,1985
+v2_frontmatter,chain,Which team owns the table behind the metric shown on the gipa_board dashboard?,Lantern,3,gipa_board; belo_spread; nobe_sessions,Lantern,4,2333,415,True,False,False,False,3,True,True,False,4,2748
+v2_frontmatter,chain,"What rolling window, in days, does the metric watched by alert tira_alarm use?",51,0,,not found (never opened a file),6,3157,496,False,True,False,True,0,False,False,False,6,3653
+v2_frontmatter,chain,Which team owns the table that replaced the legacy table legacy_zuve_snapshots?,Mosaic,1,zube_registry,Tundra,3,1612,581,False,False,False,False,1,False,False,False,3,2193
+v2_frontmatter,chain,What is the primary key column of the table that replaced the legacy table legacy_kara_events?,loka_id,0,,not found (never opened a file),6,3169,963,False,True,False,True,0,False,False,False,6,4132
+v2_frontmatter,chain,"What rolling window, in days, does the metric watched by alert razu_alarm use?",12,2,razu_alarm; kalo_score,12,3,1698,342,True,False,False,False,2,True,True,False,3,2040
+v2_frontmatter,chain,What is the primary key column of the table behind the metric watched by alert tira_alarm?,loka_id,2,tira_alarm; rami_score,not found,3,1694,280,False,False,False,False,2,False,False,False,3,1974
+v2_frontmatter,chain,What is the primary key column of the table behind the metric watched by alert tibe_alarm?,give_id,3,tibe_alarm; suti_score; zusu_events,give_id,5,2903,499,True,False,False,False,3,True,True,False,5,3402
+v2_frontmatter,chain,"What rolling window, in days, does the metric shown on the palo_board dashboard use?",16,0,,not found (never opened a file),6,3163,1896,False,True,False,True,0,False,False,False,6,5059
+v2_frontmatter,parallel,How many more days of history does the zube_registry table keep than the fono_manifest table?,6,2,fono_manifest; zube_registry,6,4,2249,489,True,False,False,False,2,True,True,False,4,2738
+v2_frontmatter,single,What is the primary key column of the kasu_ticks table?,hagi_id,1,kasu_ticks,hagi_id,2,1072,412,True,False,False,False,1,True,True,False,2,1484
+v2_frontmatter,single,"How often, in minutes, does the noti_board dashboard refresh?",59,0,,not found (never opened a file),6,3139,895,False,True,False,True,0,False,False,False,6,4034
+v2_frontmatter,parallel,"What is the combined rolling window, in days, of the belo_spread and tisu_latency metrics?",71,0,,not found (never opened a file),6,3181,1419,False,True,False,True,0,False,False,False,6,4600
+v2_frontmatter,chain,Which team owns the table that the tiha_rate metric is computed from?,Tundra,0,,not found (never opened a file),6,3145,1239,False,True,False,True,0,False,False,False,6,4384
+v2_frontmatter,chain,"What rolling window, in days, does the metric shown on the nora_board dashboard use?",34,2,nora_board; sura_spread,34,4,2219,326,True,False,False,False,2,True,True,False,4,2545
+v2_frontmatter,single,On what date was the legacy table legacy_rano_grid retired?,2025-05-02,1,legacy_rano_grid,2025-05-02,2,1076,133,True,False,False,False,1,True,True,False,2,1209
+v2_frontmatter,chain,"What rolling window, in days, does the metric shown on the halo_board dashboard use?",12,1,halo_board,7 days,3,1604,503,False,False,False,False,1,False,False,False,3,2107
+v2_frontmatter,parallel,How many more days of history does the zube_registry table keep than the tizu_events table?,192,2,zube_registry; tizu_events,192 days,5,2776,801,True,False,False,False,2,True,True,False,5,3577
+v2_frontmatter,single,After how many minutes without acknowledgement does alert tilo_alarm escalate?,35,0,,not found (never opened a file),6,3133,954,False,True,False,True,0,False,False,False,6,4087
+v2_frontmatter,chain,How many days of history does the table behind the gifo_volume metric keep?,86,2,gifo_volume; kasu_ticks,86 days,4,2210,475,True,False,False,False,2,True,True,False,4,2685
+v2_frontmatter,chain,What is the primary key column of the table behind the metric watched by alert milo_alarm?,sulo_id,3,milo_alarm; tiha_rate; noka_log,sulo_id,5,2904,672,True,False,False,False,3,True,True,False,5,3576
+v2_frontmatter,parallel,"What is the combined rolling window, in days, of the sura_spread and beti_spread metrics?",89,0,,not found (never opened a file),6,3193,1906,False,True,False,True,0,False,False,False,6,5099
+v2_frontmatter,chain,How many days of history does the table behind the kalo_score metric keep?,334,2,kalo_score; migi_manifest,334 days,4,2213,457,True,False,False,False,2,True,True,False,4,2670
+v2_frontmatter,chain,What is the primary key column of the table that replaced the legacy table legacy_rano_grid?,hagi_id,2,legacy_rano_grid; kasu_ticks,hagi_id,3,1711,296,True,False,False,False,2,True,True,False,3,2007
+v2_frontmatter,parallel,How many minutes longer does alert sufo_alarm wait before escalating than alert razu_alarm?,37,2,sufo_alarm; razu_alarm,37 minutes,4,2236,438,True,False,False,False,2,True,True,False,4,2674
+v2_frontmatter,single,How many days of history does the kasu_ticks table keep?,86,1,kasu_ticks,86 days,2,1072,146,True,False,False,False,1,True,True,False,2,1218
+v2_frontmatter,parallel,How many minutes longer does alert loha_alarm wait before escalating than alert razu_alarm?,11,2,loha_alarm; razu_alarm,11 minutes,6,3810,1398,True,False,False,False,2,True,True,False,6,5208
+v2_frontmatter,chain,"What rolling window, in days, does the metric watched by alert loha_alarm use?",55,2,loha_alarm; beti_spread,55,3,1702,281,True,False,False,False,2,True,True,False,3,1983
+v2_frontmatter,chain,How many days of history does the table behind the fobe_spread metric keep?,23,1,fobe_spread,54 days,2,1076,263,False,False,False,False,1,False,False,False,2,1339
+v2_frontmatter,single,"What rolling window, in days, does the fozu_ratio metric use?",25,1,fozu_ratio,25 days,2,1073,173,True,False,False,False,1,True,True,False,2,1246
+v2_frontmatter,chain,Which team owns the table behind the metric shown on the mira_board dashboard?,Tundra,1,mira_board,not found,2,1068,237,False,False,False,False,1,False,False,False,2,1305
+v2_frontmatter,single,What is the primary key column of the noka_log table?,sulo_id,1,noka_log,sulo_id,2,1076,265,True,False,False,False,1,True,True,False,2,1341
+v2_frontmatter,chain,How many days of history does the table behind the rami_score metric keep?,202,1,rami_score,51 days,3,1600,352,False,False,False,False,1,False,False,False,3,1952
+v2_frontmatter,chain,Which team owns the table that the sura_spread metric is computed from?,Harbor,0,,not found (never opened a file),6,3151,1440,False,True,False,True,0,False,False,False,6,4591
+v2_frontmatter,chain,"What rolling window, in days, does the metric watched by alert tibe_alarm use?",41,2,tibe_alarm; suti_score,41,4,2232,353,True,False,False,False,2,True,True,False,4,2585
+v2_frontmatter,chain,"What rolling window, in days, does the metric watched by alert sufo_alarm use?",16,2,sufo_alarm; nolo_score,16,3,1700,340,True,False,False,False,2,True,True,False,3,2040
+v2_frontmatter,chain,Which team owns the table that the fozu_ratio metric is computed from?,Mosaic,2,fozu_ratio; haka_grid,Mosaic,3,1680,320,True,False,False,False,2,True,True,False,3,2000
+v2_frontmatter,chain,"What rolling window, in days, does the metric shown on the noti_board dashboard use?",23,1,noti_board,not found,2,1079,217,False,False,False,False,1,False,False,False,2,1296
+v2_frontmatter,chain,"What rolling window, in days, does the metric watched by alert tilo_alarm use?",54,1,tilo_alarm,not found,4,2145,620,False,False,False,False,1,False,False,False,4,2765
+v2_frontmatter,chain,What is the primary key column of the table behind the metric watched by alert loha_alarm?,suve_id,1,loha_alarm,not found,3,1618,307,False,False,False,False,1,False,False,False,3,1925
+v2_frontmatter,chain,"What rolling window, in days, does the metric watched by alert milo_alarm use?",53,2,milo_alarm; tiha_rate,53,3,1700,264,True,False,False,False,2,True,True,False,3,1964
+v2_frontmatter,chain,What is the primary key column of the table behind the metric watched by alert pami_alarm?,lopa_id,1,pami_alarm,not found,2,1086,185,False,False,False,False,1,False,False,False,2,1271
+v2_frontmatter,parallel,How many minutes longer does alert loha_alarm wait before escalating than alert nogi_alarm?,4,0,,not found (never opened a file),6,3163,1951,False,True,False,True,0,False,False,False,6,5114
+v2_frontmatter,chain,What is the primary key column of the table that replaced the legacy table legacy_hami_log?,suve_id,2,kami_log; legacy_hami_log,stream_id,4,2230,698,False,False,False,False,2,False,False,False,4,2928
+v2_frontmatter,parallel,"What is the combined rolling window, in days, of the tiha_rate and ragi_score metrics?",67,0,,not found (never opened a file),6,3181,851,False,True,False,True,0,False,False,False,6,4032
+v2_frontmatter,single,What is the primary key column of the nobe_sessions table?,mino_id,1,nobe_sessions,mino_id,2,1072,312,True,False,False,False,1,True,True,False,2,1384
+v2_frontmatter,single,What is the primary key column of the zube_registry table?,loka_id,1,zube_registry,loka_id,3,1600,309,True,False,False,False,1,True,True,False,3,1909
+v2_frontmatter,chain,Which team owns the table behind the metric shown on the halo_board dashboard?,Tundra,3,halo_board; kalo_score; migi_manifest,Tundra,4,2322,427,True,False,False,False,3,True,True,False,4,2749
+v2_frontmatter,chain,Which team owns the table behind the metric shown on the zulo_board dashboard?,Lantern,0,,not found (never opened a file),6,3151,1649,False,True,False,True,0,False,False,False,6,4800
+v2_frontmatter,chain,"What rolling window, in days, does the metric watched by alert pami_alarm use?",36,2,pami_alarm; tisu_latency,36,3,1701,280,True,False,False,False,2,True,True,False,3,1981
+v2_frontmatter,single,"How often, in minutes, does the mira_board dashboard refresh?",56,1,mira_board,56 minutes,2,1064,112,True,False,False,False,1,True,True,False,2,1176
+v2_frontmatter,chain,"What rolling window, in days, does the metric shown on the vera_board dashboard use?",25,0,,not found (never opened a file),6,3163,1565,False,True,False,True,0,False,False,False,6,4728
+v2_frontmatter,single,After how many minutes without acknowledgement does alert beve_alarm escalate?,19,1,beve_alarm,19 minutes,3,1594,286,True,False,False,False,1,True,True,False,3,1880
+v2_frontmatter,single,"What rolling window, in days, does the rami_score metric use?",51,1,rami_score,51,2,1070,218,True,False,False,False,1,True,True,False,2,1288
+v2_frontmatter,chain,How many days of history does the table behind the tisu_latency metric keep?,61,1,tisu_latency,36 days,3,1603,390,False,False,False,False,1,False,False,False,3,1993
+v2_frontmatter,single,What is the primary key column of the gisu_snapshots table?,befo_id,1,gisu_snapshots,befo_id,2,1076,240,True,False,False,False,1,True,True,False,2,1316
+v2_frontmatter,single,After how many minutes without acknowledgement does alert tira_alarm escalate?,30,1,tira_alarm,30 minutes,3,1594,236,True,False,False,False,1,True,True,False,3,1830
+v2_frontmatter,chain,Which team owns the table that replaced the legacy table legacy_rano_grid?,Quarry,2,legacy_rano_grid; kasu_ticks,Quarry,3,1699,360,True,False,False,False,2,True,True,False,3,2059
+v2_frontmatter,single,"What rolling window, in days, does the veha_score metric use?",24,1,veha_score,24,3,1599,218,True,False,False,False,1,True,True,False,3,1817
+v2_frontmatter,chain,Which team owns the table that the kalo_score metric is computed from?,Tundra,2,kalo_score; migi_manifest,Tundra,3,1682,298,True,False,False,False,2,True,True,False,3,1980
+v2_frontmatter,chain,Which team owns the table that the nolo_score metric is computed from?,Tundra,0,,not found (never opened a file),6,3145,1142,False,True,False,True,0,False,False,False,6,4287
+v2_frontmatter,single,How many days of history does the tizu_events table keep?,10,1,tizu_events,10 days,2,1072,183,True,False,False,False,1,True,True,False,2,1255
+v2_frontmatter,chain,"What rolling window, in days, does the metric shown on the zulo_board dashboard use?",54,2,zulo_board; fobe_spread,54,3,1689,383,True,False,False,False,2,True,True,False,3,2072
+v2_frontmatter,parallel,How many more days of history does the bemi_log table keep than the haka_grid table?,16,0,,not found (never opened a file),6,3169,1375,False,True,False,True,0,False,False,False,6,4544
+v2_frontmatter,parallel,How many more days of history does the supa_stream table keep than the haka_grid table?,271,2,supa_stream; haka_grid,271 days,5,2761,1004,True,False,False,False,2,True,True,False,5,3765
+v2_frontmatter,parallel,"What is the combined rolling window, in days, of the besu_spread and beti_spread metrics?",78,0,,not found (never opened a file),6,3193,1949,False,True,False,True,0,False,False,False,6,5142
+v2_frontmatter,single,On what date was the legacy table legacy_zuve_snapshots retired?,2025-12-09,1,legacy_zuve_snapshots,2025-12-09,2,1085,156,True,False,False,False,1,True,True,False,2,1241
+v2_frontmatter,single,How many days of history does the migi_manifest table keep?,334,1,migi_manifest,334 days,2,1075,201,True,False,False,False,1,True,True,False,2,1276
+v2_frontmatter,chain,Which team owns the table that replaced the legacy table legacy_vepa_events?,Quarry,0,,not found (never opened a file),6,3663,1342,False,True,False,True,0,False,False,False,6,5005
+v2_frontmatter,single,On what date was the legacy table legacy_noha_ticks retired?,2026-02-18,1,legacy_noha_ticks,2026-02-18,2,1076,154,True,False,False,False,1,True,True,False,2,1230
+v2_frontmatter,chain,Which team owns the table that replaced the legacy table legacy_hami_log?,Mosaic,0,,not found (never opened a file),6,3913,1025,False,True,False,True,0,False,False,False,6,4938
+v2_frontmatter,single,After how many minutes without acknowledgement does alert loha_alarm escalate?,15,1,loha_alarm,15 minutes,2,1075,183,True,False,False,False,1,True,True,False,2,1258
+v2_frontmatter,chain,Which team owns the table that the suti_score metric is computed from?,Harbor,2,suti_score; zusu_events,Harbor,4,2213,616,True,False,False,False,2,True,True,False,4,2829
+v2_frontmatter,single,How many days of history does the mive_log table keep?,300,1,mive_log,300 days,2,1071,177,True,False,False,False,1,True,True,False,2,1248
+v2_frontmatter,parallel,How many more days of history does the noka_log table keep than the haka_grid table?,41,2,noka_log; haka_grid,41 days,4,2238,479,True,False,False,False,2,True,True,False,4,2717
+v2_frontmatter,chain,Which team owns the table that replaced the legacy table legacy_noha_ticks?,Lantern,2,legacy_noha_ticks; nobe_sessions,Lantern,3,1699,371,True,False,False,False,2,True,True,False,3,2070
+v2_frontmatter,chain,"What rolling window, in days, does the metric shown on the zugi_board dashboard use?",17,2,zugi_board; raha_spread,17,4,2216,367,True,False,False,False,2,True,True,False,4,2583
+v2_frontmatter,single,On what date was the legacy table legacy_hami_log retired?,2025-09-02,1,legacy_hami_log,2025-09-02,2,1076,155,True,False,False,False,1,True,True,False,2,1231
+v2_frontmatter,chain,What is the primary key column of the table that replaced the legacy table legacy_zuve_snapshots?,hano_id,2,legacy_zuve_snapshots; haka_grid,hano_id,5,2789,1138,True,False,False,False,2,True,True,False,5,3927
+v2_frontmatter,parallel,"What is the combined rolling window, in days, of the kalo_score and fozu_ratio metrics?",37,0,,not found (never opened a file),6,3699,2059,False,True,False,True,0,False,False,False,6,5758
+v2_frontmatter,single,What is the primary key column of the zusu_events table?,give_id,1,zusu_events,give_id,2,1071,299,True,False,False,False,1,True,True,False,2,1370
+v2_frontmatter,single,How many days of history does the zube_registry table keep?,202,1,zube_registry,202 days,2,1075,177,True,False,False,False,1,True,True,False,2,1252
+v2_frontmatter,single,"What rolling window, in days, does the besu_spread metric use?",23,1,besu_spread,23,3,1602,576,True,False,False,False,1,True,True,False,3,2178
+v2_frontmatter,chain,What is the primary key column of the table that replaced the legacy table legacy_vepa_events?,gino_id,2,legacy_vepa_events; bemi_log,gino_id,3,1718,291,True,False,False,False,2,True,True,False,3,2009
+v2_frontmatter,single,On what date was the legacy table legacy_vepa_events retired?,2026-09-01,1,legacy_vepa_events,2026-09-01,2,1080,160,True,False,False,False,1,True,True,False,2,1240
+v2_frontmatter,chain,Which team owns the table behind the metric shown on the noti_board dashboard?,Quarry,3,noti_board; besu_spread; bemi_log,Quarry,4,2336,457,True,False,False,False,3,True,True,False,4,2793
+v2_frontmatter,single,What is the primary key column of the bemi_log table?,gino_id,1,bemi_log,gino_id,2,1072,143,True,False,False,False,1,True,True,False,2,1215
+v2_frontmatter,single,How many days of history does the fono_manifest table keep?,196,1,fono_manifest,196 days,2,1076,173,True,False,False,False,1,True,True,False,2,1249
+v2_frontmatter,single,"What rolling window, in days, does the tiha_rate metric use?",53,1,tiha_rate,53 days,2,1072,122,True,False,False,False,1,True,True,False,2,1194
+v2_frontmatter,single,How many days of history does the nobe_sessions table keep?,116,1,nobe_sessions,116 days,2,1072,128,True,False,False,False,1,True,True,False,2,1200
+v2_frontmatter,parallel,"What is the combined rolling window, in days, of the ragi_score and tiha_rate metrics?",67,0,,not found (never opened a file),6,3181,1422,False,True,False,True,0,False,False,False,6,4603
+v2_frontmatter,parallel,How many minutes longer does alert tibe_alarm wait before escalating than alert razu_alarm?,14,2,tibe_alarm; razu_alarm,14 minutes,4,2236,556,True,False,False,False,2,True,True,False,4,2792
+v2_frontmatter,single,"What rolling window, in days, does the tisu_latency metric use?",36,1,tisu_latency,36 days,3,1600,216,True,False,False,False,1,True,True,False,3,1816
+v2_frontmatter,chain,Which team owns the table behind the metric shown on the palo_board dashboard?,Tundra,1,palo_board,not found,2,1068,167,False,False,False,False,1,False,False,False,2,1235
+v2_frontmatter,chain,What is the primary key column of the table behind the metric watched by alert sufo_alarm?,zura_id,1,sufo_alarm,score_id,2,1086,655,False,False,False,False,1,False,False,False,2,1741
+v2_frontmatter,chain,What is the primary key column of the table behind the metric watched by alert tilo_alarm?,nopa_id,3,tilo_alarm; fobe_spread; mipa_registry,nopa_id,4,2372,366,True,False,False,False,3,True,True,False,4,2738
+v2_frontmatter,single,After how many minutes without acknowledgement does alert tibe_alarm escalate?,18,1,tibe_alarm,18 minutes,2,1074,161,True,False,False,False,1,True,True,False,2,1235
+v2_frontmatter,parallel,How many more days of history does the fono_manifest table keep than the mipa_registry table?,173,2,fono_manifest; mipa_registry,173 days,4,2246,445,True,False,False,False,2,True,True,False,4,2691
+v2_frontmatter,single,"How often, in minutes, does the mibe_board dashboard refresh?",26,1,mibe_board,26,2,1068,195,True,False,False,False,1,True,True,False,2,1263
+v2_frontmatter,single,"How often, in minutes, does the gipa_board dashboard refresh?",47,1,gipa_board,47,3,1594,369,True,False,False,False,1,True,True,False,3,1963
+v2_frontmatter,chain,What is the primary key column of the table behind the metric watched by alert nogi_alarm?,gino_id,3,nogi_alarm; besu_spread; bemi_log,gino_id,4,2372,480,True,False,False,False,3,True,True,False,4,2852
+v2_frontmatter,parallel,How many more days of history does the nobe_sessions table keep than the noka_log table?,29,2,nobe_sessions; noka_log,29 days,3,1710,299,True,False,False,False,2,True,True,False,3,2009
+v2_frontmatter,chain,How many days of history does the table behind the belo_spread metric keep?,116,1,belo_spread,35 days,3,1602,332,False,False,False,False,1,False,False,False,3,1934
+v2_frontmatter,parallel,How many minutes longer does alert tira_alarm wait before escalating than alert tibe_alarm?,12,2,tira_alarm; tibe_alarm,12 minutes,4,2228,581,True,False,False,False,2,True,True,False,4,2809
+v2_frontmatter,chain,How many days of history does the table behind the fozu_ratio metric keep?,46,0,,not found (never opened a file),6,3157,1078,False,True,False,True,0,False,False,False,6,4235
+v2_frontmatter,chain,How many days of history does the table behind the beti_spread metric keep?,317,2,beti_spread; supa_stream,317 days,4,2218,606,True,False,False,False,2,True,True,False,4,2824
+v2_frontmatter,chain,Which team owns the table that replaced the legacy table legacy_kara_events?,Tundra,2,legacy_kara_events; zube_registry,Tundra,5,2756,1012,True,False,False,False,2,True,True,False,5,3768
+v2_frontmatter,chain,Which team owns the table that the fobe_spread metric is computed from?,Lantern,2,fobe_spread; mipa_registry,Lantern,6,3270,1269,True,False,False,False,2,True,True,False,6,4539
+v2_frontmatter,chain,Which team owns the table behind the metric shown on the nora_board dashboard?,Harbor,3,nora_board; sura_spread; kami_log,Harbor,4,2330,426,True,False,False,False,3,True,True,False,4,2756
+v2_frontmatter,chain,What is the primary key column of the table that replaced the legacy table legacy_noha_ticks?,mino_id,0,,not found (never opened a file),6,3169,655,False,True,False,True,0,False,False,False,6,3824
+v2_frontmatter,chain,Which team owns the table behind the metric shown on the mibe_board dashboard?,Mosaic,1,mibe_board,Lantern,2,1072,483,False,False,False,False,1,False,False,False,2,1555
+v2_frontmatter,single,What is the primary key column of the kano_events table?,lopa_id,0,,not found (never opened a file),6,3127,517,False,True,False,True,0,False,False,False,6,3644
+v2_frontmatter,chain,Which team owns the table that the beti_spread metric is computed from?,Mosaic,1,beti_spread,not found,3,1602,289,False,False,False,False,1,False,False,False,3,1891
+v2_frontmatter,single,"How often, in minutes, does the palo_board dashboard refresh?",6,1,palo_board,6 minutes,2,1064,148,True,False,False,False,1,True,True,False,2,1212
+v3_links,single,How many days of history does the haka_grid table keep?,46,1,haka_grid,46 days,2,1056,134,True,False,False,False,1,True,True,False,2,1190
+v3_links,chain,"What rolling window, in days, does the metric shown on the mira_board dashboard use?",53,2,mira_board; tiha_rate,53,3,1685,300,True,False,False,False,2,True,True,False,3,1985
+v3_links,chain,Which team owns the table behind the metric shown on the gipa_board dashboard?,Lantern,3,gipa_board; belo_spread; nobe_sessions,Lantern team,6,3393,1011,True,False,False,False,3,True,True,False,6,4404
+v3_links,chain,"What rolling window, in days, does the metric watched by alert tira_alarm use?",51,0,,not found (never opened a file),6,3157,496,False,True,False,True,0,False,False,False,6,3653
+v3_links,chain,Which team owns the table that replaced the legacy table legacy_zuve_snapshots?,Mosaic,1,zube_registry,not found (step limit),6,3187,1446,False,False,True,True,1,False,False,False,6,4633
+v3_links,chain,What is the primary key column of the table that replaced the legacy table legacy_kara_events?,loka_id,0,,not found (never opened a file),6,3681,1040,False,True,False,True,0,False,False,False,6,4721
+v3_links,chain,"What rolling window, in days, does the metric watched by alert razu_alarm use?",12,2,razu_alarm; kalo_score,12,3,1704,259,True,False,False,False,2,True,True,False,3,1963
+v3_links,chain,What is the primary key column of the table behind the metric watched by alert tira_alarm?,loka_id,3,tira_alarm; rami_score; zube_registry,loka_id,4,2356,366,True,False,False,False,3,True,True,False,4,2722
+v3_links,chain,What is the primary key column of the table behind the metric watched by alert tibe_alarm?,give_id,3,tibe_alarm; suti_score; zusu_events,give_id,5,2899,449,True,False,False,False,3,True,True,False,5,3348
+v3_links,chain,"What rolling window, in days, does the metric shown on the palo_board dashboard use?",16,0,,not found (never opened a file),6,3163,1676,False,True,False,True,0,False,False,False,6,4839
+v3_links,parallel,How many more days of history does the zube_registry table keep than the fono_manifest table?,6,2,fono_manifest; zube_registry,6 days,5,2745,499,True,False,False,False,2,True,True,False,5,3244
+v3_links,single,What is the primary key column of the kasu_ticks table?,hagi_id,1,kasu_ticks,hagi_id,2,1062,193,True,False,False,False,1,True,True,False,2,1255
+v3_links,single,"How often, in minutes, does the noti_board dashboard refresh?",59,0,,not found (never opened a file),6,3139,836,False,True,False,True,0,False,False,False,6,3975
+v3_links,parallel,"What is the combined rolling window, in days, of the belo_spread and tisu_latency metrics?",71,1,belo_spread,not found (step limit),6,3729,1002,False,False,True,True,1,False,False,False,6,4731
+v3_links,chain,Which team owns the table that the tiha_rate metric is computed from?,Tundra,0,,not found (never opened a file),6,3145,1115,False,True,False,True,0,False,False,False,6,4260
+v3_links,chain,"What rolling window, in days, does the metric shown on the nora_board dashboard use?",34,2,nora_board; sura_spread,34,4,2227,317,True,False,False,False,2,True,True,False,4,2544
+v3_links,single,On what date was the legacy table legacy_rano_grid retired?,2025-05-02,1,legacy_rano_grid,2025-05-02,2,1077,159,True,False,False,False,1,True,True,False,2,1236
+v3_links,chain,"What rolling window, in days, does the metric shown on the halo_board dashboard use?",12,2,halo_board; kalo_score,12,4,2214,378,True,False,False,False,2,True,True,False,4,2592
+v3_links,parallel,How many more days of history does the zube_registry table keep than the tizu_events table?,192,2,zube_registry; tizu_events,192 days,5,2742,665,True,False,False,False,2,True,True,False,5,3407
+v3_links,single,After how many minutes without acknowledgement does alert tilo_alarm escalate?,35,0,,not found (never opened a file),6,3133,1066,False,True,False,True,0,False,False,False,6,4199
+v3_links,chain,How many days of history does the table behind the gifo_volume metric keep?,86,1,gifo_volume,42 days,3,1602,418,False,False,False,False,1,False,False,False,3,2020
+v3_links,chain,What is the primary key column of the table behind the metric watched by alert milo_alarm?,sulo_id,3,milo_alarm; tiha_rate; noka_log,sulo_id,5,2900,508,True,False,False,False,3,True,True,False,5,3408
+v3_links,parallel,"What is the combined rolling window, in days, of the sura_spread and beti_spread metrics?",89,0,,not found (never opened a file),6,3193,2006,False,True,False,True,0,False,False,False,6,5199
+v3_links,chain,How many days of history does the table behind the kalo_score metric keep?,334,1,kalo_score,12 days,3,1602,390,False,False,False,False,1,False,False,False,3,1992
+v3_links,chain,What is the primary key column of the table that replaced the legacy table legacy_rano_grid?,hagi_id,2,legacy_rano_grid; kasu_ticks,hagi_id,3,1703,319,True,False,False,False,2,True,True,False,3,2022
+v3_links,parallel,How many minutes longer does alert sufo_alarm wait before escalating than alert razu_alarm?,37,2,sufo_alarm; razu_alarm,37 minutes,4,2242,567,True,False,False,False,2,True,True,False,4,2809
+v3_links,single,How many days of history does the kasu_ticks table keep?,86,1,kasu_ticks,86 days,2,1062,146,True,False,False,False,1,True,True,False,2,1208
+v3_links,parallel,How many minutes longer does alert loha_alarm wait before escalating than alert razu_alarm?,11,2,loha_alarm; razu_alarm,11 minutes,4,2248,671,True,False,False,False,2,True,True,False,4,2919
+v3_links,chain,"What rolling window, in days, does the metric watched by alert loha_alarm use?",55,2,loha_alarm; beti_spread,55,3,1712,312,True,False,False,False,2,True,True,False,3,2024
+v3_links,chain,How many days of history does the table behind the fobe_spread metric keep?,23,1,fobe_spread,54 days,2,1078,261,False,False,False,False,1,False,False,False,2,1339
+v3_links,single,"What rolling window, in days, does the fozu_ratio metric use?",25,1,fozu_ratio,25 days,2,1073,181,True,False,False,False,1,True,True,False,2,1254
+v3_links,chain,Which team owns the table behind the metric shown on the mira_board dashboard?,Tundra,3,mira_board; tiha_rate; noka_log,Tundra team,4,2323,472,True,False,False,False,3,True,True,False,4,2795
+v3_links,single,What is the primary key column of the noka_log table?,sulo_id,1,noka_log,sulo_id,2,1064,159,True,False,False,False,1,True,True,False,2,1223
+v3_links,chain,How many days of history does the table behind the rami_score metric keep?,202,1,rami_score,51 days,3,1602,352,False,False,False,False,1,False,False,False,3,1954
+v3_links,chain,Which team owns the table that the sura_spread metric is computed from?,Harbor,0,,not found (never opened a file),6,3151,1838,False,True,False,True,0,False,False,False,6,4989
+v3_links,chain,"What rolling window, in days, does the metric watched by alert tibe_alarm use?",41,2,tibe_alarm; suti_score,41,4,2236,340,True,False,False,False,2,True,True,False,4,2576
+v3_links,chain,"What rolling window, in days, does the metric watched by alert sufo_alarm use?",16,2,sufo_alarm; nolo_score,16,3,1703,264,True,False,False,False,2,True,True,False,3,1967
+v3_links,chain,Which team owns the table that the fozu_ratio metric is computed from?,Mosaic,1,fozu_ratio,Lantern team,2,1073,241,False,False,False,False,1,False,False,False,2,1314
+v3_links,chain,"What rolling window, in days, does the metric shown on the noti_board dashboard use?",23,0,,not found (never opened a file),6,3169,1391,False,True,False,True,0,False,False,False,6,4560
+v3_links,chain,"What rolling window, in days, does the metric watched by alert tilo_alarm use?",54,2,tilo_alarm; fobe_spread,54 days,6,3302,1162,True,False,False,False,2,True,True,False,6,4464
+v3_links,chain,What is the primary key column of the table behind the metric watched by alert loha_alarm?,suve_id,1,loha_alarm,not found,2,1091,190,False,False,False,False,1,False,False,False,2,1281
+v3_links,chain,"What rolling window, in days, does the metric watched by alert milo_alarm use?",53,2,milo_alarm; tiha_rate,53,3,1705,241,True,False,False,False,2,True,True,False,3,1946
+v3_links,chain,What is the primary key column of the table behind the metric watched by alert pami_alarm?,lopa_id,2,pami_alarm; tisu_latency,not found,5,2770,541,False,False,False,False,2,False,False,False,5,3311
+v3_links,parallel,How many minutes longer does alert loha_alarm wait before escalating than alert nogi_alarm?,4,2,loha_alarm; nogi_alarm,4 minutes,6,3311,1085,True,False,False,False,2,True,True,False,6,4396
+v3_links,chain,What is the primary key column of the table that replaced the legacy table legacy_hami_log?,suve_id,1,kami_log,rave_id,3,1601,469,False,False,False,False,1,False,False,False,3,2070
+v3_links,parallel,"What is the combined rolling window, in days, of the tiha_rate and ragi_score metrics?",67,2,ragi_score; tiha_rate,67 days,3,1706,252,True,False,False,False,2,True,True,False,3,1958
+v3_links,single,What is the primary key column of the nobe_sessions table?,mino_id,1,nobe_sessions,mino_id,2,1062,133,True,False,False,False,1,True,True,False,2,1195
+v3_links,single,What is the primary key column of the zube_registry table?,loka_id,1,zube_registry,loka_id,3,1588,281,True,False,False,False,1,True,True,False,3,1869
+v3_links,chain,Which team owns the table behind the metric shown on the halo_board dashboard?,Tundra,3,halo_board; kalo_score; migi_manifest,Tundra team,5,2847,567,True,False,False,False,3,True,True,False,5,3414
+v3_links,chain,Which team owns the table behind the metric shown on the zulo_board dashboard?,Lantern,1,zulo_board,not found,6,3189,1233,False,False,False,False,1,False,False,False,6,4422
+v3_links,chain,"What rolling window, in days, does the metric watched by alert pami_alarm use?",36,2,pami_alarm; tisu_latency,36,3,1705,244,True,False,False,False,2,True,True,False,3,1949
+v3_links,single,"How often, in minutes, does the mira_board dashboard refresh?",56,1,mira_board,56,2,1066,127,True,False,False,False,1,True,True,False,2,1193
+v3_links,chain,"What rolling window, in days, does the metric shown on the vera_board dashboard use?",25,0,,not found (never opened a file),6,3163,1368,False,True,False,True,0,False,False,False,6,4531
+v3_links,single,After how many minutes without acknowledgement does alert beve_alarm escalate?,19,1,beve_alarm,19 minutes,3,1598,301,True,False,False,False,1,True,True,False,3,1899
+v3_links,single,"What rolling window, in days, does the rami_score metric use?",51,1,rami_score,51,2,1072,214,True,False,False,False,1,True,True,False,2,1286
+v3_links,chain,How many days of history does the table behind the tisu_latency metric keep?,61,1,tisu_latency,36 days,3,1603,361,False,False,False,False,1,False,False,False,3,1964
+v3_links,single,What is the primary key column of the gisu_snapshots table?,befo_id,1,gisu_snapshots,befo_id,2,1066,143,True,False,False,False,1,True,True,False,2,1209
+v3_links,single,After how many minutes without acknowledgement does alert tira_alarm escalate?,30,1,tira_alarm,30 minutes,3,1596,205,True,False,False,False,1,True,True,False,3,1801
+v3_links,chain,Which team owns the table that replaced the legacy table legacy_rano_grid?,Quarry,1,legacy_rano_grid,Anchor team,2,1081,230,False,False,False,False,1,False,False,False,2,1311
+v3_links,single,"What rolling window, in days, does the veha_score metric use?",24,1,veha_score,24,3,1600,190,True,False,False,False,1,True,True,False,3,1790
+v3_links,chain,Which team owns the table that the kalo_score metric is computed from?,Tundra,2,kalo_score; migi_manifest,Tundra team,3,1674,391,True,False,False,False,2,True,True,False,3,2065
+v3_links,chain,Which team owns the table that the nolo_score metric is computed from?,Tundra,1,nolo_score,Cinder team,4,2125,511,False,False,False,False,1,False,False,False,4,2636
+v3_links,single,How many days of history does the tizu_events table keep?,10,1,tizu_events,10 days,2,1062,163,True,False,False,False,1,True,True,False,2,1225
+v3_links,chain,"What rolling window, in days, does the metric shown on the zulo_board dashboard use?",54,2,zulo_board; fobe_spread,54,3,1699,323,True,False,False,False,2,True,True,False,3,2022
+v3_links,parallel,How many more days of history does the bemi_log table keep than the haka_grid table?,16,0,,not found (never opened a file),6,3681,1657,False,True,False,True,0,False,False,False,6,5338
+v3_links,parallel,How many more days of history does the supa_stream table keep than the haka_grid table?,271,0,,not found (never opened a file),6,3169,1323,False,True,False,True,0,False,False,False,6,4492
+v3_links,parallel,"What is the combined rolling window, in days, of the besu_spread and beti_spread metrics?",78,2,besu_spread; beti_spread,78,3,1709,369,True,False,False,False,2,True,True,False,3,2078
+v3_links,single,On what date was the legacy table legacy_zuve_snapshots retired?,2025-12-09,1,legacy_zuve_snapshots,2025-12-09,2,1083,164,True,False,False,False,1,True,True,False,2,1247
+v3_links,single,How many days of history does the migi_manifest table keep?,334,1,migi_manifest,334 days,2,1063,188,True,False,False,False,1,True,True,False,2,1251
+v3_links,chain,Which team owns the table that replaced the legacy table legacy_vepa_events?,Quarry,1,legacy_vepa_events,Anchor team,2,1085,232,False,False,False,False,1,False,False,False,2,1317
+v3_links,single,On what date was the legacy table legacy_noha_ticks retired?,2026-02-18,1,legacy_noha_ticks,2026-02-18,2,1077,215,True,False,False,False,1,True,True,False,2,1292
+v3_links,chain,Which team owns the table that replaced the legacy table legacy_hami_log?,Mosaic,0,,not found (never opened a file),6,3145,1075,False,True,False,True,0,False,False,False,6,4220
+v3_links,single,After how many minutes without acknowledgement does alert loha_alarm escalate?,15,1,loha_alarm,15 minutes,2,1079,149,True,False,False,False,1,True,True,False,2,1228
+v3_links,chain,Which team owns the table that the suti_score metric is computed from?,Harbor,1,suti_score,Tundra team,5,2655,1187,False,False,False,False,1,False,False,False,5,3842
+v3_links,single,How many days of history does the mive_log table keep?,300,1,mive_log,300 days,2,1061,191,True,False,False,False,1,True,True,False,2,1252
+v3_links,parallel,How many more days of history does the noka_log table keep than the haka_grid table?,41,1,noka_log,not found,3,1607,583,False,False,False,False,1,False,False,False,3,2190
+v3_links,chain,Which team owns the table that replaced the legacy table legacy_noha_ticks?,Lantern,1,legacy_noha_ticks,Quarry team,2,1081,208,False,False,False,False,1,False,False,False,2,1289
+v3_links,chain,"What rolling window, in days, does the metric shown on the zugi_board dashboard use?",17,2,zugi_board; raha_spread,17 days,3,1695,303,True,False,False,False,2,True,True,False,3,1998
+v3_links,single,On what date was the legacy table legacy_hami_log retired?,2025-09-02,1,legacy_hami_log,2025-09-02,2,1077,160,True,False,False,False,1,True,True,False,2,1237
+v3_links,chain,What is the primary key column of the table that replaced the legacy table legacy_zuve_snapshots?,hano_id,0,,not found (never opened a file),6,3181,1222,False,True,False,True,0,False,False,False,6,4403
+v3_links,parallel,"What is the combined rolling window, in days, of the kalo_score and fozu_ratio metrics?",37,0,,not found (never opened a file),6,3187,2072,False,True,False,True,0,False,False,False,6,5259
+v3_links,single,What is the primary key column of the zusu_events table?,give_id,1,zusu_events,give_id,2,1061,141,True,False,False,False,1,True,True,False,2,1202
+v3_links,single,How many days of history does the zube_registry table keep?,202,1,zube_registry,202 days,2,1063,200,True,False,False,False,1,True,True,False,2,1263
+v3_links,single,"What rolling window, in days, does the besu_spread metric use?",23,1,besu_spread,23,3,1604,319,True,False,False,False,1,True,True,False,3,1923
+v3_links,chain,What is the primary key column of the table that replaced the legacy table legacy_vepa_events?,gino_id,2,legacy_vepa_events; bemi_log,gino_id,3,1710,331,True,False,False,False,2,True,True,False,3,2041
+v3_links,single,On what date was the legacy table legacy_vepa_events retired?,2026-09-01,1,legacy_vepa_events,2026-09-01,2,1081,194,True,False,False,False,1,True,True,False,2,1275
+v3_links,chain,Which team owns the table behind the metric shown on the noti_board dashboard?,Quarry,2,noti_board; besu_spread,not found,3,1690,334,False,False,False,False,2,False,False,False,3,2024
+v3_links,single,What is the primary key column of the bemi_log table?,gino_id,1,bemi_log,gino_id,2,1062,159,True,False,False,False,1,True,True,False,2,1221
+v3_links,single,How many days of history does the fono_manifest table keep?,196,1,fono_manifest,196 days,2,1064,168,True,False,False,False,1,True,True,False,2,1232
+v3_links,single,"What rolling window, in days, does the tiha_rate metric use?",53,1,tiha_rate,53,2,1073,148,True,False,False,False,1,True,True,False,2,1221
+v3_links,single,How many days of history does the nobe_sessions table keep?,116,1,nobe_sessions,116 days,2,1062,142,True,False,False,False,1,True,True,False,2,1204
+v3_links,parallel,"What is the combined rolling window, in days, of the ragi_score and tiha_rate metrics?",67,0,,not found (never opened a file),6,3181,1275,False,True,False,True,0,False,False,False,6,4456
+v3_links,parallel,How many minutes longer does alert tibe_alarm wait before escalating than alert razu_alarm?,14,2,tibe_alarm; razu_alarm,14 minutes,4,2242,560,True,False,False,False,2,True,True,False,4,2802
+v3_links,single,"What rolling window, in days, does the tisu_latency metric use?",36,1,tisu_latency,36,3,1600,301,True,False,False,False,1,True,True,False,3,1901
+v3_links,chain,Which team owns the table behind the metric shown on the palo_board dashboard?,Tundra,1,palo_board,not found,2,1070,167,False,False,False,False,1,False,False,False,2,1237
+v3_links,chain,What is the primary key column of the table behind the metric watched by alert sufo_alarm?,zura_id,3,sufo_alarm; nolo_score; fono_manifest,zura_id,4,2365,367,True,False,False,False,3,True,True,False,4,2732
+v3_links,chain,What is the primary key column of the table behind the metric watched by alert tilo_alarm?,nopa_id,3,tilo_alarm; fobe_spread; mipa_registry,nopa_id,4,2378,338,True,False,False,False,3,True,True,False,4,2716
+v3_links,single,After how many minutes without acknowledgement does alert tibe_alarm escalate?,18,1,tibe_alarm,18 minutes,2,1076,131,True,False,False,False,1,True,True,False,2,1207
+v3_links,parallel,How many more days of history does the fono_manifest table keep than the mipa_registry table?,173,2,fono_manifest; mipa_registry,173 days,5,2744,496,True,False,False,False,2,True,True,False,5,3240
+v3_links,single,"How often, in minutes, does the mibe_board dashboard refresh?",26,1,mibe_board,26,2,1070,177,True,False,False,False,1,True,True,False,2,1247
+v3_links,single,"How often, in minutes, does the gipa_board dashboard refresh?",47,1,gipa_board,47 minutes,2,1072,166,True,False,False,False,1,True,True,False,2,1238
+v3_links,chain,What is the primary key column of the table behind the metric watched by alert nogi_alarm?,gino_id,3,nogi_alarm; besu_spread; bemi_log,gino_id,6,3440,714,True,False,False,False,3,True,True,False,6,4154
+v3_links,parallel,How many more days of history does the nobe_sessions table keep than the noka_log table?,29,2,nobe_sessions; noka_log,29 days,3,1678,249,True,False,False,False,2,True,True,False,3,1927
+v3_links,chain,How many days of history does the table behind the belo_spread metric keep?,116,1,belo_spread,35 days,3,1603,321,False,False,False,False,1,False,False,False,3,1924
+v3_links,parallel,How many minutes longer does alert tira_alarm wait before escalating than alert tibe_alarm?,12,2,tira_alarm; tibe_alarm,12 minutes,3,1705,565,True,False,False,False,2,True,True,False,3,2270
+v3_links,chain,How many days of history does the table behind the fozu_ratio metric keep?,46,0,,not found (never opened a file),6,3669,1077,False,True,False,True,0,False,False,False,6,4746
+v3_links,chain,How many days of history does the table behind the beti_spread metric keep?,317,1,beti_spread,55 days,3,1607,430,False,False,False,False,1,False,False,False,3,2037
+v3_links,chain,Which team owns the table that replaced the legacy table legacy_kara_events?,Tundra,1,legacy_kara_events,Mosaic team,5,2662,1134,False,False,False,False,1,False,False,False,5,3796
+v3_links,chain,Which team owns the table that the fobe_spread metric is computed from?,Lantern,0,,not found (never opened a file),6,3151,1804,False,True,False,True,0,False,False,False,6,4955
+v3_links,chain,Which team owns the table behind the metric shown on the nora_board dashboard?,Harbor,1,nora_board,Quarry team,2,1077,250,False,False,False,False,1,False,False,False,2,1327
+v3_links,chain,What is the primary key column of the table that replaced the legacy table legacy_noha_ticks?,mino_id,1,kasu_ticks,hagi_id,3,1605,590,False,False,False,False,1,False,False,False,3,2195
+v3_links,chain,Which team owns the table behind the metric shown on the mibe_board dashboard?,Mosaic,3,mibe_board; ragi_score; gisu_snapshots,Mosaic team,4,2339,584,True,False,False,False,3,True,True,False,4,2923
+v3_links,single,What is the primary key column of the kano_events table?,lopa_id,0,,not found (never opened a file),6,3639,438,False,True,False,True,0,False,False,False,6,4077
+v3_links,chain,Which team owns the table that the beti_spread metric is computed from?,Mosaic,1,beti_spread,Harbor team,3,1604,313,False,False,False,False,1,False,False,False,3,1917
+v3_links,single,"How often, in minutes, does the palo_board dashboard refresh?",6,1,palo_board,6,2,1066,178,True,False,False,False,1,True,True,False,2,1244
+v4_index,single,How many days of history does the haka_grid table keep?,46,1,haka_grid,46 days,2,3086,195,True,False,False,False,1,True,True,False,2,3281
+v4_index,chain,"What rolling window, in days, does the metric shown on the mira_board dashboard use?",53,0,,not found (never opened a file),6,9253,2013,False,True,False,True,0,False,False,False,6,11266
+v4_index,chain,Which team owns the table behind the metric shown on the gipa_board dashboard?,Lantern,3,gipa_board; belo_spread; nobe_sessions,Lantern team,4,6331,816,True,False,False,False,3,True,True,False,4,7147
+v4_index,chain,"What rolling window, in days, does the metric watched by alert tira_alarm use?",51,2,tira_alarm; rami_score,51,3,4706,253,True,False,False,False,2,True,True,False,3,4959
+v4_index,chain,Which team owns the table that replaced the legacy table legacy_zuve_snapshots?,Mosaic,0,,not found (never opened a file),6,10527,1792,False,True,False,True,0,False,False,False,6,12319
+v4_index,chain,What is the primary key column of the table that replaced the legacy table legacy_kara_events?,loka_id,2,legacy_kara_events; zube_registry,loka_id,3,4725,333,True,False,False,False,2,True,True,False,3,5058
+v4_index,chain,"What rolling window, in days, does the metric watched by alert razu_alarm use?",12,0,,not found (never opened a file),6,9253,1893,False,True,False,True,0,False,False,False,6,11146
+v4_index,chain,What is the primary key column of the table behind the metric watched by alert tira_alarm?,loka_id,1,tira_alarm,not found,2,3102,482,False,False,False,False,1,False,False,False,2,3584
+v4_index,chain,What is the primary key column of the table behind the metric watched by alert tibe_alarm?,give_id,1,tibe_alarm,not found,3,4652,435,False,False,False,False,1,False,False,False,3,5087
+v4_index,chain,"What rolling window, in days, does the metric shown on the palo_board dashboard use?",16,0,,not found (never opened a file),6,10533,2066,False,True,False,True,0,False,False,False,6,12599
+v4_index,parallel,How many more days of history does the zube_registry table keep than the fono_manifest table?,6,0,,not found (never opened a file),6,9265,1734,False,True,False,True,0,False,False,False,6,10999
+v4_index,single,What is the primary key column of the kasu_ticks table?,hagi_id,1,kasu_ticks,hagi_id,2,3092,204,True,False,False,False,1,True,True,False,2,3296
+v4_index,single,"How often, in minutes, does the noti_board dashboard refresh?",59,1,noti_board,59,3,4630,317,True,False,False,False,1,True,True,False,3,4947
+v4_index,parallel,"What is the combined rolling window, in days, of the belo_spread and tisu_latency metrics?",71,2,belo_spread; tisu_latency,71,6,9353,1451,True,False,False,False,2,True,True,False,6,10804
+v4_index,chain,Which team owns the table that the tiha_rate metric is computed from?,Tundra,0,,not found (never opened a file),6,9235,2091,False,True,False,True,0,False,False,False,6,11326
+v4_index,chain,"What rolling window, in days, does the metric shown on the nora_board dashboard use?",34,0,,not found (never opened a file),6,9259,1605,False,True,False,True,0,False,False,False,6,10864
+v4_index,single,On what date was the legacy table legacy_rano_grid retired?,2025-05-02,1,legacy_rano_grid,2025-05-02,3,4635,646,True,False,False,False,1,True,True,False,3,5281
+v4_index,chain,"What rolling window, in days, does the metric shown on the halo_board dashboard use?",12,0,,not found (never opened a file),6,9253,2080,False,True,False,True,0,False,False,False,6,11333
+v4_index,parallel,How many more days of history does the zube_registry table keep than the tizu_events table?,192,2,zube_registry; tizu_events,192 days,3,4723,812,True,False,False,False,2,True,True,False,3,5535
+v4_index,single,After how many minutes without acknowledgement does alert tilo_alarm escalate?,35,0,,not found (never opened a file),6,9223,2082,False,True,False,True,0,False,False,False,6,11305
+v4_index,chain,How many days of history does the table behind the gifo_volume metric keep?,86,1,gifo_volume,42 days,3,4635,525,False,False,False,False,1,False,False,False,3,5160
+v4_index,chain,What is the primary key column of the table behind the metric watched by alert milo_alarm?,sulo_id,1,milo_alarm,not found,5,7744,817,False,False,False,False,1,False,False,False,5,8561
+v4_index,parallel,"What is the combined rolling window, in days, of the sura_spread and beti_spread metrics?",89,1,sura_spread,not found,2,3107,371,False,False,False,False,1,False,False,False,2,3478
+v4_index,chain,How many days of history does the table behind the kalo_score metric keep?,334,0,,not found (never opened a file),6,9241,1220,False,True,False,True,0,False,False,False,6,10461
+v4_index,chain,What is the primary key column of the table that replaced the legacy table legacy_rano_grid?,hagi_id,2,legacy_rano_grid; kasu_ticks,hagi_id,3,4724,837,True,False,False,False,2,True,True,False,3,5561
+v4_index,parallel,How many minutes longer does alert sufo_alarm wait before escalating than alert razu_alarm?,37,2,sufo_alarm; razu_alarm,37 minutes,4,6266,865,True,False,False,False,2,True,True,False,4,7131
+v4_index,single,How many days of history does the kasu_ticks table keep?,86,1,kasu_ticks,86 days,3,4632,315,True,False,False,False,1,True,True,False,3,4947
+v4_index,parallel,How many minutes longer does alert loha_alarm wait before escalating than alert razu_alarm?,11,2,loha_alarm; razu_alarm,11 minutes,4,6268,644,True,False,False,False,2,True,True,False,4,6912
+v4_index,chain,"What rolling window, in days, does the metric watched by alert loha_alarm use?",55,0,,not found (never opened a file),6,9253,1683,False,True,False,True,0,False,False,False,6,10936
+v4_index,chain,How many days of history does the table behind the fobe_spread metric keep?,23,0,,not found (never opened a file),6,9247,1181,False,True,False,True,0,False,False,False,6,10428
+v4_index,single,"What rolling window, in days, does the fozu_ratio metric use?",25,1,fozu_ratio,25,2,3093,201,True,False,False,False,1,True,True,False,2,3294
+v4_index,chain,Which team owns the table behind the metric shown on the mira_board dashboard?,Tundra,0,,not found (never opened a file),6,9235,2314,False,True,False,True,0,False,False,False,6,11549
+v4_index,single,What is the primary key column of the noka_log table?,sulo_id,1,noka_log,sulo_id,3,4634,642,True,False,False,False,1,True,True,False,3,5276
+v4_index,chain,How many days of history does the table behind the rami_score metric keep?,202,1,rami_score,51 days,3,4635,409,False,False,False,False,1,False,False,False,3,5044
+v4_index,chain,Which team owns the table that the sura_spread metric is computed from?,Harbor,0,,not found (never opened a file),6,9241,2067,False,True,False,True,0,False,False,False,6,11308
+v4_index,chain,"What rolling window, in days, does the metric watched by alert tibe_alarm use?",41,0,,not found (never opened a file),6,9253,2616,False,True,False,True,0,False,False,False,6,11869
+v4_index,chain,"What rolling window, in days, does the metric watched by alert sufo_alarm use?",16,0,,not found (never opened a file),6,10533,3607,False,True,False,True,0,False,False,False,6,14140
+v4_index,chain,Which team owns the table that the fozu_ratio metric is computed from?,Mosaic,0,,not found (never opened a file),6,9241,2899,False,True,False,True,0,False,False,False,6,12140
+v4_index,chain,"What rolling window, in days, does the metric shown on the noti_board dashboard use?",23,0,,not found (never opened a file),6,9259,1776,False,True,False,True,0,False,False,False,6,11035
+v4_index,chain,"What rolling window, in days, does the metric watched by alert tilo_alarm use?",54,2,tilo_alarm; fobe_spread,54,5,7807,586,True,False,False,False,2,True,True,False,5,8393
+v4_index,chain,What is the primary key column of the table behind the metric watched by alert loha_alarm?,suve_id,1,loha_alarm,ts,3,4653,591,False,False,False,False,1,False,False,False,3,5244
+v4_index,chain,"What rolling window, in days, does the metric watched by alert milo_alarm use?",53,2,milo_alarm; tiha_rate,53,6,9349,1718,True,False,False,False,2,True,True,False,6,11067
+v4_index,chain,What is the primary key column of the table behind the metric watched by alert pami_alarm?,lopa_id,1,pami_alarm,not found,2,3106,284,False,False,False,False,1,False,False,False,2,3390
+v4_index,parallel,How many minutes longer does alert loha_alarm wait before escalating than alert nogi_alarm?,4,2,loha_alarm; nogi_alarm,4 minutes,4,6269,530,True,False,False,False,2,True,True,False,4,6799
+v4_index,chain,What is the primary key column of the table that replaced the legacy table legacy_hami_log?,suve_id,1,legacy_hami_log,id,3,4653,760,False,False,False,False,1,False,False,False,3,5413
+v4_index,parallel,"What is the combined rolling window, in days, of the tiha_rate and ragi_score metrics?",67,1,tiha_rate,100 days,4,6199,1123,False,False,False,False,1,False,False,False,4,7322
+v4_index,single,What is the primary key column of the nobe_sessions table?,mino_id,1,nobe_sessions,mino_id,2,3092,184,True,False,False,False,1,True,True,False,2,3276
+v4_index,single,What is the primary key column of the zube_registry table?,loka_id,1,zube_registry,loka_id,2,3093,229,True,False,False,False,1,True,True,False,2,3322
+v4_index,chain,Which team owns the table behind the metric shown on the halo_board dashboard?,Tundra,0,,not found (never opened a file),6,9235,2497,False,True,False,True,0,False,False,False,6,11732
+v4_index,chain,Which team owns the table behind the metric shown on the zulo_board dashboard?,Lantern,0,,not found (never opened a file),6,9241,644,False,True,False,True,0,False,False,False,6,9885
+v4_index,chain,"What rolling window, in days, does the metric watched by alert pami_alarm use?",36,2,pami_alarm; tisu_latency,36 days,3,4714,301,True,False,False,False,2,True,True,False,3,5015
+v4_index,single,"How often, in minutes, does the mira_board dashboard refresh?",56,1,mira_board,56,3,4624,409,True,False,False,False,1,True,True,False,3,5033
+v4_index,chain,"What rolling window, in days, does the metric shown on the vera_board dashboard use?",25,0,,not found (never opened a file),6,10533,1393,False,True,False,True,0,False,False,False,6,11926
+v4_index,single,After how many minutes without acknowledgement does alert beve_alarm escalate?,19,1,beve_alarm,19 minutes,6,9246,1060,True,False,False,False,1,True,True,False,6,10306
+v4_index,single,"What rolling window, in days, does the rami_score metric use?",51,1,rami_score,51,3,4632,412,True,False,False,False,1,True,True,False,3,5044
+v4_index,chain,How many days of history does the table behind the tisu_latency metric keep?,61,0,,not found (never opened a file),6,12313,1458,False,True,False,True,0,False,False,False,6,13771
+v4_index,single,What is the primary key column of the gisu_snapshots table?,befo_id,1,gisu_snapshots,befo_id,3,4690,335,True,False,False,False,1,True,True,False,3,5025
+v4_index,single,After how many minutes without acknowledgement does alert tira_alarm escalate?,30,1,tira_alarm,30 minutes,3,4629,584,True,False,False,False,1,True,True,False,3,5213
+v4_index,chain,Which team owns the table that replaced the legacy table legacy_rano_grid?,Quarry,0,,not found (never opened a file),6,9235,2714,False,True,False,True,0,False,False,False,6,11949
+v4_index,single,"What rolling window, in days, does the veha_score metric use?",24,0,,not found (never opened a file),6,9235,1361,False,True,False,True,0,False,False,False,6,10596
+v4_index,single,How many days of history does the tizu_events table keep?,10,1,tizu_events,10 days,3,4632,371,True,False,False,False,1,True,True,False,3,5003
+v4_index,chain,"What rolling window, in days, does the metric shown on the zulo_board dashboard use?",54,0,,not found (never opened a file),6,9259,1564,False,True,False,True,0,False,False,False,6,10823
+v4_index,parallel,How many more days of history does the bemi_log table keep than the haka_grid table?,16,2,bemi_log; haka_grid,16 days,3,4714,421,True,False,False,False,2,True,True,False,3,5135
+v4_index,parallel,How many more days of history does the supa_stream table keep than the haka_grid table?,271,2,supa_stream; haka_grid,271 days,3,4714,517,True,False,False,False,2,True,True,False,3,5231
+v4_index,parallel,"What is the combined rolling window, in days, of the besu_spread and beti_spread metrics?",78,2,besu_spread; beti_spread,78,3,4718,390,True,False,False,False,2,True,True,False,3,5108
+v4_index,single,On what date was the legacy table legacy_zuve_snapshots retired?,2025-12-09,1,legacy_zuve_snapshots,2025-12-09,3,4645,645,True,False,False,False,1,True,True,False,3,5290
+v4_index,single,How many days of history does the migi_manifest table keep?,334,1,migi_manifest,334 days,3,4633,354,True,False,False,False,1,True,True,False,3,4987
+v4_index,chain,Which team owns the table that replaced the legacy table legacy_vepa_events?,Quarry,1,legacy_vepa_events,Anchor team,3,4646,631,False,False,False,False,1,False,False,False,3,5277
+v4_index,single,On what date was the legacy table legacy_noha_ticks retired?,2026-02-18,1,legacy_noha_ticks,2026-02-18,2,3095,219,True,False,False,False,1,True,True,False,2,3314
+v4_index,chain,Which team owns the table that replaced the legacy table legacy_hami_log?,Mosaic,0,,not found (never opened a file),6,9235,2102,False,True,False,True,0,False,False,False,6,11337
+v4_index,single,After how many minutes without acknowledgement does alert loha_alarm escalate?,15,1,loha_alarm,15 minutes,6,9255,711,True,False,False,False,1,True,True,False,6,9966
+v4_index,chain,Which team owns the table that the suti_score metric is computed from?,Harbor,0,,not found (never opened a file),6,9235,1784,False,True,False,True,0,False,False,False,6,11019
+v4_index,single,How many days of history does the mive_log table keep?,300,1,mive_log,300 days,3,4631,353,True,False,False,False,1,True,True,False,3,4984
+v4_index,chain,Which team owns the table that the kalo_score metric is computed from?,Tundra,0,,not found (never opened a file),6,12051,1845,False,True,False,True,0,False,False,False,6,13896
+v4_index,chain,Which team owns the table that the nolo_score metric is computed from?,Tundra,0,,not found (never opened a file),6,9235,1993,False,True,False,True,0,False,False,False,6,11228
+v4_index,parallel,How many more days of history does the noka_log table keep than the haka_grid table?,41,1,noka_log,not found,2,3106,348,False,False,False,False,1,False,False,False,2,3454
+v4_index,chain,Which team owns the table that replaced the legacy table legacy_noha_ticks?,Lantern,0,,not found (never opened a file),6,12307,1973,False,True,False,True,0,False,False,False,6,14280
+v4_index,chain,"What rolling window, in days, does the metric shown on the zugi_board dashboard use?",17,0,,not found (never opened a file),6,9259,1714,False,True,False,True,0,False,False,False,6,10973
+v4_index,single,On what date was the legacy table legacy_hami_log retired?,2025-09-02,1,legacy_hami_log,2025-09-02,3,4635,488,True,False,False,False,1,True,True,False,3,5123
+v4_index,chain,What is the primary key column of the table that replaced the legacy table legacy_zuve_snapshots?,hano_id,0,,not found (never opened a file),6,9271,2144,False,True,False,True,0,False,False,False,6,11415
+v4_index,parallel,"What is the combined rolling window, in days, of the kalo_score and fozu_ratio metrics?",37,2,kalo_score; fozu_ratio,37,3,4710,435,True,False,False,False,2,True,True,False,3,5145
+v4_index,single,What is the primary key column of the zusu_events table?,give_id,1,zusu_events,give_id,2,3091,160,True,False,False,False,1,True,True,False,2,3251
+v4_index,single,How many days of history does the zube_registry table keep?,202,1,zube_registry,202 days,3,4633,493,True,False,False,False,1,True,True,False,3,5126
+v4_index,single,"What rolling window, in days, does the besu_spread metric use?",23,1,besu_spread,23,3,4637,418,True,False,False,False,1,True,True,False,3,5055
+v4_index,chain,What is the primary key column of the table that replaced the legacy table legacy_vepa_events?,gino_id,0,,not found (never opened a file),6,10801,2197,False,True,False,True,0,False,False,False,6,12998
+v4_index,single,On what date was the legacy table legacy_vepa_events retired?,2026-09-01,1,legacy_vepa_events,2026-09-01,2,3099,193,True,False,False,False,1,True,True,False,2,3292
+v4_index,chain,Which team owns the table behind the metric shown on the noti_board dashboard?,Quarry,0,,not found (never opened a file),6,9241,1370,False,True,False,True,0,False,False,False,6,10611
+v4_index,single,What is the primary key column of the bemi_log table?,gino_id,1,bemi_log,gino_id,3,4632,232,True,False,False,False,1,True,True,False,3,4864
+v4_index,single,How many days of history does the fono_manifest table keep?,196,1,fono_manifest,196 days,3,4634,412,True,False,False,False,1,True,True,False,3,5046
+v4_index,single,"What rolling window, in days, does the tiha_rate metric use?",53,1,tiha_rate,53,4,6175,889,True,False,False,False,1,True,True,False,4,7064
+v4_index,single,How many days of history does the nobe_sessions table keep?,116,1,nobe_sessions,116 days,3,4632,431,True,False,False,False,1,True,True,False,3,5063
+v4_index,parallel,"What is the combined rolling window, in days, of the ragi_score and tiha_rate metrics?",67,0,,not found (never opened a file),6,9271,2069,False,True,False,True,0,False,False,False,6,11340
+v4_index,parallel,How many minutes longer does alert tibe_alarm wait before escalating than alert razu_alarm?,14,2,tibe_alarm; razu_alarm,14 minutes,4,6266,934,True,False,False,False,2,True,True,False,4,7200
+v4_index,single,"What rolling window, in days, does the tisu_latency metric use?",36,1,tisu_latency,36,3,4633,387,True,False,False,False,1,True,True,False,3,5020
+v4_index,chain,Which team owns the table behind the metric shown on the palo_board dashboard?,Tundra,0,,not found (never opened a file),6,9235,1624,False,True,False,True,0,False,False,False,6,10859
+v4_index,chain,What is the primary key column of the table behind the metric watched by alert sufo_alarm?,zura_id,0,,not found (never opened a file),6,9259,828,False,True,False,True,0,False,False,False,6,10087
+v4_index,chain,What is the primary key column of the table behind the metric watched by alert tilo_alarm?,nopa_id,1,tilo_alarm,not found,4,6199,978,False,False,False,False,1,False,False,False,4,7177
+v4_index,single,After how many minutes without acknowledgement does alert tibe_alarm escalate?,18,1,tibe_alarm,18 minutes,5,7714,421,True,False,False,False,1,True,True,False,5,8135
+v4_index,parallel,How many more days of history does the fono_manifest table keep than the mipa_registry table?,173,1,fono_manifest,not found,2,3108,378,False,False,False,False,1,False,False,False,2,3486
+v4_index,single,"How often, in minutes, does the mibe_board dashboard refresh?",26,1,mibe_board,26,3,4629,312,True,False,False,False,1,True,True,False,3,4941
+v4_index,single,"How often, in minutes, does the gipa_board dashboard refresh?",47,1,gipa_board,47,2,3088,186,True,False,False,False,1,True,True,False,2,3274
+v4_index,chain,What is the primary key column of the table behind the metric watched by alert nogi_alarm?,gino_id,1,nogi_alarm,not found,3,4653,786,False,False,False,False,1,False,False,False,3,5439
+v4_index,parallel,How many more days of history does the nobe_sessions table keep than the noka_log table?,29,2,nobe_sessions; noka_log,29 days,3,4723,434,True,False,False,False,2,True,True,False,3,5157
+v4_index,chain,How many days of history does the table behind the belo_spread metric keep?,116,0,,not found (never opened a file),6,11801,836,False,True,False,True,0,False,False,False,6,12637
+v4_index,parallel,How many minutes longer does alert tira_alarm wait before escalating than alert tibe_alarm?,12,2,tira_alarm; tibe_alarm,12 minutes,5,7802,909,True,False,False,False,2,True,True,False,5,8711
+v4_index,chain,How many days of history does the table behind the fozu_ratio metric keep?,46,0,,not found (never opened a file),6,9247,1442,False,True,False,True,0,False,False,False,6,10689
+v4_index,chain,How many days of history does the table behind the beti_spread metric keep?,317,1,beti_spread,365 days,5,7728,964,False,False,False,False,1,False,False,False,5,8692
+v4_index,chain,Which team owns the table that replaced the legacy table legacy_kara_events?,Tundra,0,,not found (never opened a file),6,9235,2289,False,True,False,True,0,False,False,False,6,11524
+v4_index,chain,Which team owns the table that the fobe_spread metric is computed from?,Lantern,0,,not found (never opened a file),6,10777,3012,False,True,False,True,0,False,False,False,6,13789
+v4_index,chain,Which team owns the table behind the metric shown on the nora_board dashboard?,Harbor,1,nora_board,not found,3,4636,1363,False,False,False,False,1,False,False,False,3,5999
+v4_index,chain,What is the primary key column of the table that replaced the legacy table legacy_noha_ticks?,mino_id,2,legacy_noha_ticks; nobe_sessions,mino_id,6,9362,872,True,False,False,False,2,True,True,False,6,10234
+v4_index,chain,Which team owns the table behind the metric shown on the mibe_board dashboard?,Mosaic,0,,not found (never opened a file),6,9241,1815,False,True,False,True,0,False,False,False,6,11056
+v4_index,single,What is the primary key column of the kano_events table?,lopa_id,1,kano_events,lopa_id,3,4626,427,True,False,False,False,1,True,True,False,3,5053
+v4_index,chain,Which team owns the table that the beti_spread metric is computed from?,Mosaic,0,,not found (never opened a file),6,10521,1975,False,True,False,True,0,False,False,False,6,12496
+v4_index,single,"How often, in minutes, does the palo_board dashboard refresh?",6,1,palo_board,6,3,4624,274,True,False,False,False,1,True,True,False,3,4898
+v5_full,single,How many days of history does the haka_grid table keep?,46,1,haka_grid,46 days,4,6174,575,True,False,False,False,1,True,True,False,4,6749
+v5_full,chain,"What rolling window, in days, does the metric shown on the mira_board dashboard use?",53,0,,not found (never opened a file),6,12325,1552,False,True,False,True,0,False,False,False,6,13877
+v5_full,chain,Which team owns the table behind the metric shown on the gipa_board dashboard?,Lantern,1,gipa_board,Harbor,2,3116,683,False,False,False,False,1,False,False,False,2,3799
+v5_full,chain,"What rolling window, in days, does the metric watched by alert tira_alarm use?",51,0,,not found (never opened a file),6,10783,2962,False,True,False,True,0,False,False,False,6,13745
+v5_full,chain,Which team owns the table that replaced the legacy table legacy_zuve_snapshots?,Mosaic,0,,not found (never opened a file),6,9247,1583,False,True,False,True,0,False,False,False,6,10830
+v5_full,chain,What is the primary key column of the table that replaced the legacy table legacy_kara_events?,loka_id,2,legacy_kara_events; zube_registry,loka_id,3,4783,413,True,False,False,False,2,True,True,False,3,5196
+v5_full,chain,"What rolling window, in days, does the metric watched by alert razu_alarm use?",12,1,razu_alarm,30 days,3,4671,582,False,False,False,False,1,False,False,False,3,5253
+v5_full,chain,What is the primary key column of the table behind the metric watched by alert tira_alarm?,loka_id,1,tira_alarm,ts,3,4669,821,False,False,False,False,1,False,False,False,3,5490
+v5_full,chain,What is the primary key column of the table behind the metric watched by alert tibe_alarm?,give_id,1,tibe_alarm,not found,3,4674,377,False,False,False,False,1,False,False,False,3,5051
+v5_full,chain,"What rolling window, in days, does the metric shown on the palo_board dashboard use?",16,0,,not found (never opened a file),6,9253,1149,False,True,False,True,0,False,False,False,6,10402
+v5_full,parallel,How many more days of history does the zube_registry table keep than the fono_manifest table?,6,1,zube_registry,22 days,3,4666,859,False,False,False,False,1,False,False,False,3,5525
+v5_full,single,What is the primary key column of the kasu_ticks table?,hagi_id,1,kasu_ticks,hagi_id,3,4642,427,True,False,False,False,1,True,True,False,3,5069
+v5_full,single,"How often, in minutes, does the noti_board dashboard refresh?",59,1,noti_board,59,3,4654,299,True,False,False,False,1,True,True,False,3,4953
+v5_full,parallel,"What is the combined rolling window, in days, of the belo_spread and tisu_latency metrics?",71,0,,not found (never opened a file),6,9271,2149,False,True,False,True,0,False,False,False,6,11420
+v5_full,chain,Which team owns the table that the tiha_rate metric is computed from?,Tundra,0,,not found (never opened a file),6,9235,2209,False,True,False,True,0,False,False,False,6,11444
+v5_full,chain,"What rolling window, in days, does the metric shown on the nora_board dashboard use?",34,0,,not found (never opened a file),6,9259,2038,False,True,False,True,0,False,False,False,6,11297
+v5_full,single,On what date was the legacy table legacy_rano_grid retired?,2025-05-02,1,legacy_rano_grid,2025-05-02,2,3118,151,True,False,False,False,1,True,True,False,2,3269
+v5_full,chain,"What rolling window, in days, does the metric shown on the halo_board dashboard use?",12,0,,not found (never opened a file),6,9253,1757,False,True,False,True,0,False,False,False,6,11010
+v5_full,parallel,How many more days of history does the zube_registry table keep than the tizu_events table?,192,2,zube_registry; tizu_events,192 days,3,4757,462,True,False,False,False,2,True,True,False,3,5219
+v5_full,single,After how many minutes without acknowledgement does alert tilo_alarm escalate?,35,0,,not found (never opened a file),6,9223,1499,False,True,False,True,0,False,False,False,6,10722
+v5_full,chain,How many days of history does the table behind the gifo_volume metric keep?,86,1,gifo_volume,365 days,3,4657,643,False,False,False,False,1,False,False,False,3,5300
+v5_full,chain,What is the primary key column of the table behind the metric watched by alert milo_alarm?,sulo_id,1,milo_alarm,not found,2,3128,218,False,False,False,False,1,False,False,False,2,3346
+v5_full,parallel,"What is the combined rolling window, in days, of the sura_spread and beti_spread metrics?",89,2,sura_spread; beti_spread,89,3,4778,427,True,False,False,False,2,True,True,False,3,5205
+v5_full,chain,How many days of history does the table behind the kalo_score metric keep?,334,0,,not found (never opened a file),6,10777,1239,False,True,False,True,0,False,False,False,6,12016
+v5_full,chain,What is the primary key column of the table that replaced the legacy table legacy_rano_grid?,hagi_id,2,legacy_rano_grid; kasu_ticks,hagi_id,4,6326,838,True,False,False,False,2,True,True,False,4,7164
+v5_full,parallel,How many minutes longer does alert sufo_alarm wait before escalating than alert razu_alarm?,37,2,sufo_alarm; razu_alarm,37 minutes,4,6332,759,True,False,False,False,2,True,True,False,4,7091
+v5_full,single,How many days of history does the kasu_ticks table keep?,86,1,kasu_ticks,86 days,3,4642,388,True,False,False,False,1,True,True,False,3,5030
+v5_full,parallel,How many minutes longer does alert loha_alarm wait before escalating than alert razu_alarm?,11,2,loha_alarm; razu_alarm,11 minutes,3,4793,430,True,False,False,False,2,True,True,False,3,5223
+v5_full,chain,"What rolling window, in days, does the metric watched by alert loha_alarm use?",55,0,,not found (never opened a file),6,9253,2079,False,True,False,True,0,False,False,False,6,11332
+v5_full,chain,How many days of history does the table behind the fobe_spread metric keep?,23,0,,not found (never opened a file),6,10783,1241,False,True,False,True,0,False,False,False,6,12024
+v5_full,single,"What rolling window, in days, does the fozu_ratio metric use?",25,1,fozu_ratio,25,3,4656,502,True,False,False,False,1,True,True,False,3,5158
+v5_full,chain,Which team owns the table behind the metric shown on the mira_board dashboard?,Tundra,0,,not found (never opened a file),6,9235,846,False,True,False,True,0,False,False,False,6,10081
+v5_full,single,What is the primary key column of the noka_log table?,sulo_id,1,noka_log,sulo_id,3,4646,519,True,False,False,False,1,True,True,False,3,5165
+v5_full,chain,How many days of history does the table behind the rami_score metric keep?,202,0,,not found (never opened a file),6,9241,1459,False,True,False,True,0,False,False,False,6,10700
+v5_full,chain,Which team owns the table that the sura_spread metric is computed from?,Harbor,0,,not found (never opened a file),6,9241,1971,False,True,False,True,0,False,False,False,6,11212
+v5_full,chain,"What rolling window, in days, does the metric watched by alert tibe_alarm use?",41,0,,not found (never opened a file),6,9253,2086,False,True,False,True,0,False,False,False,6,11339
+v5_full,chain,"What rolling window, in days, does the metric watched by alert sufo_alarm use?",16,0,,not found (never opened a file),6,9253,2539,False,True,False,True,0,False,False,False,6,11792
+v5_full,chain,Which team owns the table that the fozu_ratio metric is computed from?,Mosaic,2,fozu_ratio; haka_grid,Mosaic,3,4745,334,True,False,False,False,2,True,True,False,3,5079
+v5_full,chain,"What rolling window, in days, does the metric shown on the noti_board dashboard use?",23,0,,not found (never opened a file),6,9259,2123,False,True,False,True,0,False,False,False,6,11382
+v5_full,chain,"What rolling window, in days, does the metric watched by alert tilo_alarm use?",54,0,,not found (never opened a file),6,10789,3373,False,True,False,True,0,False,False,False,6,14162
+v5_full,chain,What is the primary key column of the table behind the metric watched by alert loha_alarm?,suve_id,2,loha_alarm; beti_spread,stream_id,3,4790,595,False,False,False,False,2,False,False,False,3,5385
+v5_full,chain,"What rolling window, in days, does the metric watched by alert milo_alarm use?",53,0,,not found (never opened a file),6,10533,3371,False,True,False,True,0,False,False,False,6,13904
+v5_full,chain,What is the primary key column of the table behind the metric watched by alert pami_alarm?,lopa_id,1,pami_alarm,timestamp,2,3128,382,False,False,False,False,1,False,False,False,2,3510
+v5_full,parallel,How many minutes longer does alert loha_alarm wait before escalating than alert nogi_alarm?,4,2,loha_alarm; nogi_alarm,4 minutes,4,6341,786,True,False,False,False,2,True,True,False,4,7127
+v5_full,chain,What is the primary key column of the table that replaced the legacy table legacy_hami_log?,suve_id,2,legacy_hami_log; supa_stream,suve_id,5,7872,898,True,False,False,False,2,True,True,False,5,8770
+v5_full,parallel,"What is the combined rolling window, in days, of the tiha_rate and ragi_score metrics?",67,0,,not found (never opened a file),6,9271,2210,False,True,False,True,0,False,False,False,6,11481
+v5_full,single,What is the primary key column of the nobe_sessions table?,mino_id,1,nobe_sessions,mino_id,3,4702,410,True,False,False,False,1,True,True,False,3,5112
+v5_full,single,What is the primary key column of the zube_registry table?,loka_id,1,zube_registry,not found,2,3105,200,False,False,False,False,1,True,False,False,2,3305
+v5_full,chain,Which team owns the table behind the metric shown on the halo_board dashboard?,Tundra,0,,not found (never opened a file),6,10771,1672,False,True,False,True,0,False,False,False,6,12443
+v5_full,chain,Which team owns the table behind the metric shown on the zulo_board dashboard?,Lantern,0,,not found (never opened a file),6,9241,663,False,True,False,True,0,False,False,False,6,9904
+v5_full,chain,"What rolling window, in days, does the metric watched by alert pami_alarm use?",36,0,,not found (never opened a file),6,10789,3116,False,True,False,True,0,False,False,False,6,13905
+v5_full,single,"How often, in minutes, does the mira_board dashboard refresh?",56,1,mira_board,56,2,3106,159,True,False,False,False,1,True,True,False,2,3265
+v5_full,chain,"What rolling window, in days, does the metric shown on the vera_board dashboard use?",25,0,,not found (never opened a file),6,9253,2082,False,True,False,True,0,False,False,False,6,11335
+v5_full,single,After how many minutes without acknowledgement does alert beve_alarm escalate?,19,1,beve_alarm,19 minutes,3,4653,315,True,False,False,False,1,True,True,False,3,4968
+v5_full,single,"What rolling window, in days, does the rami_score metric use?",51,0,,not found (never opened a file),6,9235,1842,False,True,False,True,0,False,False,False,6,11077
+v5_full,chain,How many days of history does the table behind the tisu_latency metric keep?,61,1,tisu_latency,180 days,4,6203,890,False,False,False,False,1,False,False,False,4,7093
+v5_full,single,What is the primary key column of the gisu_snapshots table?,befo_id,1,gisu_snapshots,befo_id,2,3106,332,True,False,False,False,1,True,True,False,2,3438
+v5_full,single,After how many minutes without acknowledgement does alert tira_alarm escalate?,30,1,tira_alarm,30 minutes,4,6190,529,True,False,False,False,1,True,True,False,4,6719
+v5_full,chain,Which team owns the table that replaced the legacy table legacy_rano_grid?,Quarry,0,,not found (never opened a file),6,10771,2304,False,True,False,True,0,False,False,False,6,13075
+v5_full,single,"What rolling window, in days, does the veha_score metric use?",24,0,,not found (never opened a file),6,9235,1198,False,True,False,True,0,False,False,False,6,10433
+v5_full,chain,Which team owns the table that the kalo_score metric is computed from?,Tundra,0,,not found (never opened a file),6,9235,2413,False,True,False,True,0,False,False,False,6,11648
+v5_full,chain,Which team owns the table that the nolo_score metric is computed from?,Tundra,0,,not found (never opened a file),6,9235,1504,False,True,False,True,0,False,False,False,6,10739
+v5_full,single,How many days of history does the tizu_events table keep?,10,1,tizu_events,10 days,2,3102,195,True,False,False,False,1,True,True,False,2,3297
+v5_full,chain,"What rolling window, in days, does the metric shown on the zulo_board dashboard use?",54,0,,not found (never opened a file),6,9259,1823,False,True,False,True,0,False,False,False,6,11082
+v5_full,parallel,How many more days of history does the bemi_log table keep than the haka_grid table?,16,2,bemi_log; haka_grid,16 days,3,4744,331,True,False,False,False,2,True,True,False,3,5075
+v5_full,parallel,How many more days of history does the supa_stream table keep than the haka_grid table?,271,2,supa_stream; haka_grid,271 days,3,4744,275,True,False,False,False,2,True,True,False,3,5019
+v5_full,parallel,"What is the combined rolling window, in days, of the besu_spread and beti_spread metrics?",78,0,,not found (never opened a file),6,10819,1993,False,True,False,True,0,False,False,False,6,12812
+v5_full,single,On what date was the legacy table legacy_zuve_snapshots retired?,2025-12-09,1,legacy_zuve_snapshots,2025-12-09,3,4667,323,True,False,False,False,1,True,True,False,3,4990
+v5_full,single,How many days of history does the migi_manifest table keep?,334,1,migi_manifest,334 days,3,4645,364,True,False,False,False,1,True,True,False,3,5009
+v5_full,chain,Which team owns the table that replaced the legacy table legacy_vepa_events?,Quarry,2,legacy_vepa_events; bemi_log,Quarry,4,6318,732,True,False,False,False,2,True,True,False,4,7050
+v5_full,single,On what date was the legacy table legacy_noha_ticks retired?,2026-02-18,1,legacy_noha_ticks,2026-02-18,2,3118,368,True,False,False,False,1,True,True,False,2,3486
+v5_full,chain,Which team owns the table that replaced the legacy table legacy_hami_log?,Mosaic,0,,not found (never opened a file),6,9235,1983,False,True,False,True,0,False,False,False,6,11218
+v5_full,single,After how many minutes without acknowledgement does alert loha_alarm escalate?,15,1,loha_alarm,15 minutes,3,4659,744,True,False,False,False,1,True,True,False,3,5403
+v5_full,chain,Which team owns the table that the suti_score metric is computed from?,Harbor,2,suti_score; zusu_events,Harbor,6,9381,1306,True,False,False,False,2,True,True,False,6,10687
+v5_full,single,How many days of history does the mive_log table keep?,300,1,mive_log,300 days,3,4641,687,True,False,False,False,1,True,True,False,3,5328
+v5_full,parallel,How many more days of history does the noka_log table keep than the haka_grid table?,41,2,noka_log; haka_grid,41 days,3,4752,404,True,False,False,False,2,True,True,False,3,5156
+v5_full,chain,Which team owns the table that replaced the legacy table legacy_noha_ticks?,Lantern,0,,not found (never opened a file),6,9235,1842,False,True,False,True,0,False,False,False,6,11077
+v5_full,chain,"What rolling window, in days, does the metric shown on the zugi_board dashboard use?",17,0,,not found (never opened a file),6,10539,1736,False,True,False,True,0,False,False,False,6,12275
+v5_full,single,On what date was the legacy table legacy_hami_log retired?,2025-09-02,1,legacy_hami_log,2025-09-02,3,4658,427,True,False,False,False,1,True,True,False,3,5085
+v5_full,chain,What is the primary key column of the table that replaced the legacy table legacy_zuve_snapshots?,hano_id,1,legacy_zuve_snapshots,grid_id,5,7781,1323,False,False,False,False,1,False,False,False,5,9104
+v5_full,parallel,"What is the combined rolling window, in days, of the kalo_score and fozu_ratio metrics?",37,1,kalo_score,19 days,2,3126,707,False,False,False,False,1,False,False,False,2,3833
+v5_full,single,What is the primary key column of the zusu_events table?,give_id,1,zusu_events,give_id,4,6181,361,True,False,False,False,1,True,True,False,4,6542
+v5_full,single,How many days of history does the zube_registry table keep?,202,1,zube_registry,202 days,3,4645,365,True,False,False,False,1,True,True,False,3,5010
+v5_full,single,"What rolling window, in days, does the besu_spread metric use?",23,1,besu_spread,23,3,4659,353,True,False,False,False,1,True,True,False,3,5012
+v5_full,chain,What is the primary key column of the table that replaced the legacy table legacy_vepa_events?,gino_id,2,legacy_vepa_events; bemi_log,gino_id,5,7881,1223,True,False,False,False,2,True,True,False,5,9104
+v5_full,single,On what date was the legacy table legacy_vepa_events retired?,2026-09-01,1,legacy_vepa_events,2026-09-01,2,3122,188,True,False,False,False,1,True,True,False,2,3310
+v5_full,chain,Which team owns the table behind the metric shown on the noti_board dashboard?,Quarry,1,noti_board,not found (step limit),6,9289,1101,False,False,True,True,1,False,False,False,6,10390
+v5_full,single,What is the primary key column of the bemi_log table?,gino_id,1,bemi_log,gino_id,2,3102,167,True,False,False,False,1,True,True,False,2,3269
+v5_full,single,How many days of history does the fono_manifest table keep?,196,1,fono_manifest,196 days,3,4646,357,True,False,False,False,1,True,True,False,3,5003
+v5_full,single,"What rolling window, in days, does the tiha_rate metric use?",53,0,,not found (never opened a file),6,9235,2148,False,True,False,True,0,False,False,False,6,11383
+v5_full,single,How many days of history does the nobe_sessions table keep?,116,1,nobe_sessions,116 days,3,4642,345,True,False,False,False,1,True,True,False,3,4987
+v5_full,parallel,"What is the combined rolling window, in days, of the ragi_score and tiha_rate metrics?",67,1,ragi_score,21 days,4,6225,1324,False,False,False,False,1,False,False,False,4,7549
+v5_full,parallel,How many minutes longer does alert tibe_alarm wait before escalating than alert razu_alarm?,14,2,tibe_alarm; razu_alarm,14 minutes,4,6332,776,True,False,False,False,2,True,True,False,4,7108
+v5_full,single,"What rolling window, in days, does the tisu_latency metric use?",36,1,tisu_latency,36,2,3115,211,True,False,False,False,1,True,True,False,2,3326
+v5_full,chain,Which team owns the table behind the metric shown on the palo_board dashboard?,Tundra,0,,not found (never opened a file),6,9235,2019,False,True,False,True,0,False,False,False,6,11254
+v5_full,chain,What is the primary key column of the table behind the metric watched by alert sufo_alarm?,zura_id,0,,not found (never opened a file),6,10795,1103,False,True,False,True,0,False,False,False,6,11898
+v5_full,chain,What is the primary key column of the table behind the metric watched by alert tilo_alarm?,nopa_id,1,tilo_alarm,ts,3,4677,747,False,False,False,False,1,False,False,False,3,5424
+v5_full,single,After how many minutes without acknowledgement does alert tibe_alarm escalate?,18,1,tibe_alarm,18 minutes,6,9276,866,True,False,False,False,1,True,True,False,6,10142
+v5_full,parallel,How many more days of history does the fono_manifest table keep than the mipa_registry table?,173,2,fono_manifest; mipa_registry,173 days,3,4759,446,True,False,False,False,2,True,True,False,3,5205
+v5_full,single,"How often, in minutes, does the mibe_board dashboard refresh?",26,1,mibe_board,26,3,4651,320,True,False,False,False,1,True,True,False,3,4971
+v5_full,single,"How often, in minutes, does the gipa_board dashboard refresh?",47,1,gipa_board,47,2,3112,211,True,False,False,False,1,True,True,False,2,3323
+v5_full,chain,What is the primary key column of the table behind the metric watched by alert nogi_alarm?,gino_id,1,nogi_alarm,not found,3,4677,416,False,False,False,False,1,False,False,False,3,5093
+v5_full,parallel,How many more days of history does the nobe_sessions table keep than the noka_log table?,29,2,nobe_sessions; noka_log,29 days,4,6302,794,True,False,False,False,2,True,True,False,4,7096
+v5_full,chain,How many days of history does the table behind the belo_spread metric keep?,116,0,,not found (never opened a file),6,9241,864,False,True,False,True,0,False,False,False,6,10105
+v5_full,parallel,How many minutes longer does alert tira_alarm wait before escalating than alert tibe_alarm?,12,2,tira_alarm; tibe_alarm,12 minutes,4,6324,534,True,False,False,False,2,True,True,False,4,6858
+v5_full,chain,How many days of history does the table behind the fozu_ratio metric keep?,46,0,,not found (never opened a file),6,9247,1316,False,True,False,True,0,False,False,False,6,10563
+v5_full,chain,How many days of history does the table behind the beti_spread metric keep?,317,2,beti_spread; supa_stream,317 days,4,6302,634,True,False,False,False,2,True,True,False,4,6936
+v5_full,chain,Which team owns the table that replaced the legacy table legacy_kara_events?,Tundra,2,legacy_kara_events; zube_registry,Tundra,3,4771,459,True,False,False,False,2,True,True,False,3,5230
+v5_full,chain,Which team owns the table that the fobe_spread metric is computed from?,Lantern,0,,not found (never opened a file),6,9241,1735,False,True,False,True,0,False,False,False,6,10976
+v5_full,chain,Which team owns the table behind the metric shown on the nora_board dashboard?,Harbor,1,nora_board,not found,2,3117,744,False,False,False,False,1,False,False,False,2,3861
+v5_full,chain,What is the primary key column of the table that replaced the legacy table legacy_noha_ticks?,mino_id,0,,not found (never opened a file),6,10539,1946,False,True,False,True,0,False,False,False,6,12485
+v5_full,chain,Which team owns the table behind the metric shown on the mibe_board dashboard?,Mosaic,0,,not found (never opened a file),6,9241,2415,False,True,False,True,0,False,False,False,6,11656
+v5_full,single,What is the primary key column of the kano_events table?,lopa_id,1,kano_events,lopa_id,2,3097,185,True,False,False,False,1,True,True,False,2,3282
+v5_full,chain,Which team owns the table that the beti_spread metric is computed from?,Mosaic,0,,not found (never opened a file),6,9241,1794,False,True,False,True,0,False,False,False,6,11035
+v5_full,single,"How often, in minutes, does the palo_board dashboard refresh?",6,1,palo_board,6,3,4646,306,True,False,False,False,1,True,True,False,3,4952
